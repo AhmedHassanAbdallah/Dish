@@ -90,7 +90,7 @@ public class PullRefresh extends FrameLayout {
         spinner.setAlpha(1f);
         spinner.setVisibility(VISIBLE);
         content.animate().translationY(trigger * 0.6f).setDuration(120).start();
-        listener.onRefresh(() -> post(this::reset));
+        listener.onRefresh(() -> new android.os.Handler(android.os.Looper.getMainLooper()).post(this::reset));
     }
 
     void reset() {
