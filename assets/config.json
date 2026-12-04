@@ -1,0 +1,146 @@
+{
+  "version": "3",
+  "updated": "2026-12-04",
+  "arabize": {
+    "tatweel_default": false,
+    "tatweel_max": 40,
+    "words": {
+      "fath": "الفتح",
+      "fate": "الفتح",
+      "fatih": "الفتح",
+      "fatah": "الفتح",
+      "rahma": "الرحمة",
+      "rahmah": "الرحمة",
+      "rahman": "الرحمن",
+      "resala": "الرسالة",
+      "risala": "الرسالة",
+      "risalah": "الرسالة",
+      "resalah": "الرسالة",
+      "sharjah": "الشارقة",
+      "sharja": "الشارقة",
+      "sharqa": "الشارقة",
+      "azhari": "الأزهري",
+      "azhar": "الأزهر",
+      "sonna": "سنة",
+      "sunna": "سنة",
+      "sunnah": "سنة",
+      "sonnah": "سنة",
+      "nas": "الناس",
+      "hikma": "حكمة",
+      "hikmah": "حكمة",
+      "noor": "نور",
+      "nur": "نور",
+      "nour": "نور",
+      "salam": "سلام",
+      "salaam": "سلام",
+      "amal": "أمل",
+      "wafa": "وفاء",
+      "wafaa": "وفاء",
+      "al fath sonnah": "الفتح السنة",
+      "al fath sonna": "الفتح السنة",
+      "alfath sonnah": "الفتح السنة",
+      "al rahma": "الرحمة",
+      "al resala": "الرسالة",
+      "al nas": "الناس",
+      "sharjah quran": "الشارقة القرآن",
+      "qatar quran": "قطر القرآن"
+    }
+  },
+  "update": {
+    "title": "ما الجديد في النسخة V.{version} ✨",
+    "cta": "قم بالتحديث الآن للاستفادة",
+    "lines": [
+      "🔁 المحوّل بقى اسمه CONVERT — حوّل أي صيغة لأي صيغة",
+      "💾 قراءة دمب الفلاش (4 ميجا) وتحويله لملف db15 عادي",
+      "🛰 ضبط الطبق — اختار القمر ومكانك وهيقولك اتجاه الطبق وزاوية ميله",
+      "📡 ملفات قنوات جديدة: سيناتور 9900 Max، رويال 888 Extra",
+      "🧩 كل عناوين الشاشة الرئيسية بتتحدث من السيرفر من غير نسخة جديدة",
+      "🔔 تنبيه أول ما ينزل ملف قنوات جديد"
+    ],
+    "force_update": true,
+    "gate_title": "لازم تحدّث البرنامج"
+  },
+  "notify": {
+    "head": "اشعار بالجديد",
+    "title": "اشعار بالجديد V.{version} ✨"
+  },
+  "home": {
+    "order": [
+      "sunplus",
+      "twin",
+      "chmax",
+      "gx",
+      "hisi",
+      "hisidb",
+      "lgtv",
+      "samsungtv",
+      "rcvfiles",
+      "software"
+    ],
+    "hidden": [],
+    "texts": {
+      "header": {
+        "title": "اختر نوع الريسيفر",
+        "sub": "اضغط على النوع المناسب لجهازك"
+      },
+      "buttons": {
+        "theme": "المظهر: ",
+        "update_check": "🔍 البحث عن تحديث",
+        "starters": "ابدأ بملف جاهز",
+        "files_update": "تحديث ملفات القنوات",
+        "receiver_guide": "كيف أعرف نوع ريسيفري",
+        "inspect": "افحص نوع الملف",
+        "pull_guide": "كيف أسحب ملف القنوات؟"
+      },
+      "smart": {
+        "title": "شاشات ريسيفر داخلي",
+        "icon": "TV"
+      },
+      "merge": {
+        "title": "دمج ملفات القنوات",
+        "sub": "اجمع كذا ملف في ملف واحد بدون تكرار",
+        "desc": "صن بلص / CHMax / HiSilicon",
+        "icon": "MIX"
+      },
+      "convert": {
+        "title": "المحول جميع الصيغ",
+        "sub": "حوّل أي صيغة لأي صيغة",
+        "desc": "CHMAX / Hisilicon / GX / db / Sunplus",
+        "icon": "CONVERT"
+      },
+      "chipsets": {
+        "sunplus": {
+          "icon": "SUNPLUS"
+        },
+        "twin": {
+          "icon": "TWIN"
+        },
+        "chmax": {
+          "icon": "CHMAX"
+        },
+        "gx": {
+          "icon": "GX"
+        },
+        "hisi": {
+          "icon": "XML"
+        },
+        "hisidb": {
+          "icon": "DB"
+        },
+        "lgtv": {
+          "icon": "LG"
+        },
+        "samsungtv": {
+          "icon": "Samsung"
+        },
+        "software": {
+          "icon": "SOFT"
+        }
+      }
+    }
+  },
+  "support": {
+    "title": "احمد حسن",
+    "subtitle": "دعمك يساعدنا"
+  }
+}

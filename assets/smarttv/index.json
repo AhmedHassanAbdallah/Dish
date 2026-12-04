@@ -1,0 +1,314 @@
+[
+ {
+  "brand": "lg",
+  "folder": "LG 32LM550BPVA",
+  "variant": "",
+  "name": "lg_1485.TLL",
+  "asset": "smarttv/lg_1485.TLL",
+  "family": "32LM550BPVA"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 32LM550BPVA",
+  "variant": "",
+  "name": "lg_1486.TLL",
+  "asset": "smarttv/lg_1486.TLL",
+  "family": "32LM550BPVA"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 43LH510V-TD",
+  "variant": "",
+  "name": "lg_1497.TLL",
+  "asset": "smarttv/lg_1497.TLL",
+  "family": "43LH510V-TD"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 43LH510V-TD",
+  "variant": "",
+  "name": "lg_1498.TLL",
+  "asset": "smarttv/lg_1498.TLL",
+  "family": "43LH510V-TD"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 43LM6300PVB",
+  "variant": "",
+  "name": "lg_1487.TLL",
+  "asset": "smarttv/lg_1487.TLL",
+  "family": "43LM6300PVB"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 43LM6300PVB",
+  "variant": "",
+  "name": "lg_1488.TLL",
+  "asset": "smarttv/lg_1488.TLL",
+  "family": "43LM6300PVB"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 50UP7500PVG",
+  "variant": "",
+  "name": "lg_1493.TLL",
+  "asset": "smarttv/lg_1493.TLL",
+  "family": "50UP7500PVG"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 50UP7500PVG",
+  "variant": "",
+  "name": "lg_1494.TLL",
+  "asset": "smarttv/lg_1494.TLL",
+  "family": "50UP7500PVG"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 55NU850B6LA.DFUDLWE",
+  "variant": "",
+  "name": "lg_1489.TLL",
+  "asset": "smarttv/lg_1489.TLL",
+  "family": "55NU850B6LA.DFUDLWE"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 55NU850B6LA.DFUDLWE",
+  "variant": "",
+  "name": "lg_1490.TLL",
+  "asset": "smarttv/lg_1490.TLL",
+  "family": "55NU850B6LA.DFUDLWE"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 55UN7340PVC",
+  "variant": "",
+  "name": "lg_1499.TLL",
+  "asset": "smarttv/lg_1499.TLL",
+  "family": "55UN7340PVC"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 55UN7340PVC",
+  "variant": "",
+  "name": "lg_1500.TLL",
+  "asset": "smarttv/lg_1500.TLL",
+  "family": "55UN7340PVC"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 55UQ91006LC",
+  "variant": "",
+  "name": "lg_1495.TLL",
+  "asset": "smarttv/lg_1495.TLL",
+  "family": "55UQ91006LC"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 55UQ91006LC",
+  "variant": "",
+  "name": "lg_1496.TLL",
+  "asset": "smarttv/lg_1496.TLL",
+  "family": "55UQ91006LC"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 65UA84006LB.DFUFLWE",
+  "variant": "",
+  "name": "lg_1491.TLL",
+  "asset": "smarttv/lg_1491.TLL",
+  "family": "65UA84006LB.DFUFLWE"
+ },
+ {
+  "brand": "lg",
+  "folder": "LG 65UA84006LB.DFUFLWE",
+  "variant": "",
+  "name": "lg_1492.TLL",
+  "asset": "smarttv/lg_1492.TLL",
+  "family": "65UA84006LB.DFUFLWE"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 101",
+  "variant": "",
+  "name": "samsung_1510.zip",
+  "asset": "smarttv/samsung_1510.zip",
+  "family": "101"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 103",
+  "variant": "",
+  "name": "samsung_1502.zip",
+  "asset": "smarttv/samsung_1502.zip",
+  "family": "103"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 108",
+  "variant": "",
+  "name": "samsung_1504.zip",
+  "asset": "smarttv/samsung_1504.zip",
+  "family": "108"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 109",
+  "variant": "",
+  "name": "samsung_1501.zip",
+  "asset": "smarttv/samsung_1501.zip",
+  "family": "109"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 109",
+  "variant": "",
+  "name": "samsung_1505.zip",
+  "asset": "smarttv/samsung_1505.zip",
+  "family": "109"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 109",
+  "variant": "",
+  "name": "samsung_1506.zip",
+  "asset": "smarttv/samsung_1506.zip",
+  "family": "109"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 109",
+  "variant": "",
+  "name": "samsung_1507.zip",
+  "asset": "smarttv/samsung_1507.zip",
+  "family": "109"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 109",
+  "variant": "",
+  "name": "samsung_1517.zip",
+  "asset": "smarttv/samsung_1517.zip",
+  "family": "109"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 109",
+  "variant": "",
+  "name": "samsung_1519.zip",
+  "asset": "smarttv/samsung_1519.zip",
+  "family": "109"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 109",
+  "variant": "",
+  "name": "samsung_1520.zip",
+  "asset": "smarttv/samsung_1520.zip",
+  "family": "109"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 109",
+  "variant": "",
+  "name": "samsung_1521.zip",
+  "asset": "smarttv/samsung_1521.zip",
+  "family": "109"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 109",
+  "variant": "",
+  "name": "samsung_1522.zip",
+  "asset": "smarttv/samsung_1522.zip",
+  "family": "109"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 110",
+  "variant": "",
+  "name": "samsung_1503.zip",
+  "asset": "smarttv/samsung_1503.zip",
+  "family": "110"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 110",
+  "variant": "",
+  "name": "samsung_1508.zip",
+  "asset": "smarttv/samsung_1508.zip",
+  "family": "110"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 110",
+  "variant": "",
+  "name": "samsung_1509.zip",
+  "asset": "smarttv/samsung_1509.zip",
+  "family": "110"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 111",
+  "variant": "",
+  "name": "samsung_1523.zip",
+  "asset": "smarttv/samsung_1523.zip",
+  "family": "111"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 88",
+  "variant": "",
+  "name": "samsung_1511.zip",
+  "asset": "smarttv/samsung_1511.zip",
+  "family": "88"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 88",
+  "variant": "",
+  "name": "samsung_1512.zip",
+  "asset": "smarttv/samsung_1512.zip",
+  "family": "88"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 89",
+  "variant": "",
+  "name": "samsung_1513.zip",
+  "asset": "smarttv/samsung_1513.zip",
+  "family": "89"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 89",
+  "variant": "",
+  "name": "samsung_1514.zip",
+  "asset": "smarttv/samsung_1514.zip",
+  "family": "89"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 89",
+  "variant": "",
+  "name": "samsung_1515.zip",
+  "asset": "smarttv/samsung_1515.zip",
+  "family": "89"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 89",
+  "variant": "",
+  "name": "samsung_1516.zip",
+  "asset": "smarttv/samsung_1516.zip",
+  "family": "89"
+ },
+ {
+  "brand": "samsung",
+  "folder": "Samsung • إصدار 89",
+  "variant": "",
+  "name": "samsung_1518.zip",
+  "asset": "smarttv/samsung_1518.zip",
+  "family": "89"
+ }
+]

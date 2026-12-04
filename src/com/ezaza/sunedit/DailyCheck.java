@@ -52,6 +52,34 @@ public class DailyCheck extends JobService {
     @Override
     public boolean onStopJob(JobParameters params) { return false; }
 
+    /** One notification per new APK version listed in the manifest; tapping it opens the update sheet. */
+    static void notifyAppUpdateIfNewer(Context c, org.json.JSONObject manifest) {
+        if (manifest == null) return;
+        try {
+            int nv = manifest.optInt("apk_version", 0);
+            int cur = c.getPackageManager().getPackageInfo(c.getPackageName(), 0).versionCode;
+            if (nv <= cur) return;
+            android.content.SharedPreferences p = RcvSync.prefs(c);
+            if (p.getInt("apk_notified", 0) >= nv) return;
+            NotificationManager nm = (NotificationManager) c.getSystemService(Context.NOTIFICATION_SERVICE);
+            if (nm == null) return;
+            Notification.Builder nb;
+            if (Build.VERSION.SDK_INT >= 26) {
+                nm.createNotificationChannel(new NotificationChannel("app_update", "تحديث البرنامج", NotificationManager.IMPORTANCE_DEFAULT));
+                nb = new Notification.Builder(c, "app_update");
+            } else nb = new Notification.Builder(c);
+            Intent i = new Intent(c, MainActivity.class).putExtra("show_update", true)
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+            PendingIntent pi = PendingIntent.getActivity(c, 1, i, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+            nb.setSmallIcon(Icon.createWithResource(c, c.getApplicationInfo().icon))
+              .setContentTitle(MainActivity.NOTIFY_TITLE_TPL.replace("{version}", String.valueOf(nv)))
+              .setContentText("تحديث جديد متاح — اضغط للتحديث")
+              .setContentIntent(pi).setAutoCancel(true);
+            nm.notify(7003, nb.build());
+            p.edit().putInt("apk_notified", nv).apply();
+        } catch (Exception ignored) { }
+    }
+
     void notifyNew(RcvSync.Diff d) {
         NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
         if (nm == null) return;

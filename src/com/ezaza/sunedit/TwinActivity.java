@@ -230,7 +230,6 @@ public class TwinActivity extends Activity {
         bSave.setOnClickListener(v -> save());
         setContentView(root);
         Theme.applyWindow(this);
-        Watermark.addToActivity(this);
         load();
     }
 
@@ -352,7 +351,7 @@ public class TwinActivity extends Activity {
         e.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
         if (montage != null) {
             final Montage.Ch ch = mRows.get(i);
-            new Watermark.Builder(this).setTitle("تعديل الاسم (حتى 21 حرفاً)").setView(e)
+            new Dlg(this).setTitle("تعديل الاسم (حتى 21 حرفاً)").setView(e)
                 .setPositiveButton("حفظ", (d, w) -> {
                     String nn = Arab.clean(e.getText().toString());
                     if (nn.length() > 21) nn = nn.substring(0, 21);
@@ -364,21 +363,21 @@ public class TwinActivity extends Activity {
         }
         if (tll != null) {
             final Tll.Channel ch = tllRows.get(i);
-            new Watermark.Builder(this).setTitle("تعديل الاسم").setView(e)
+            new Dlg(this).setTitle("تعديل الاسم").setView(e)
                 .setPositiveButton("حفظ", (d, w) -> { Tll.setName(ch, Arab.clean(e.getText().toString())); dirty = true; load(); })
                 .setNegativeButton("إلغاء", null).show();
             return;
         }
         if (samsungZip != null) {
             final long id = rows.get(i)[0];
-            new Watermark.Builder(this).setTitle("تعديل الاسم").setView(e)
+            new Dlg(this).setTitle("تعديل الاسم").setView(e)
                 .setPositiveButton("حفظ", (d, w) -> { sq.execSQL("update SRV set srvName=? where srvId=?", new Object[]{Tll.swapEncode(Arab.clean(e.getText().toString())), id}); dirty = true; load(); })
                 .setNegativeButton("إلغاء", null).show();
             return;
         }
         if (chmax != null) {
             final Chmax.Obj ch = chRows.get(i);
-            new Watermark.Builder(this).setTitle("تعديل الاسم").setView(e)
+            new Dlg(this).setTitle("تعديل الاسم").setView(e)
                 .setPositiveButton("حفظ", (d, w) -> {
                     chmax.setName(ch, Arab.clean(e.getText().toString()));
                     dirty = true; load();
@@ -387,7 +386,7 @@ public class TwinActivity extends Activity {
         }
         if (SqChan.editable(fam)) {
             final SqChan.Item it = sqItems.get(i);
-            new Watermark.Builder(this).setTitle("تعديل الاسم").setView(e)
+            new Dlg(this).setTitle("تعديل الاسم").setView(e)
                 .setPositiveButton("حفظ", (d, w) -> {
                     String nn = Arab.clean(e.getText().toString());
                     if (nn.isEmpty()) return;
@@ -397,7 +396,7 @@ public class TwinActivity extends Activity {
             return;
         }
         final long id = rows.get(i)[0];
-        new Watermark.Builder(this).setTitle("تعديل الاسم").setView(e)
+        new Dlg(this).setTitle("تعديل الاسم").setView(e)
             .setPositiveButton("حفظ", (d, w) -> {
                 sq.execSQL("update program_table set name=? where id=?", new Object[]{e.getText().toString(), id});
                 dirty = true; load();
@@ -407,7 +406,7 @@ public class TwinActivity extends Activity {
     void montageSheet(int i) {
         final int row = i;
         String[] actions = {"تعديل الاسم", "نقل", "حذف"};
-        new Watermark.Builder(this).setTitle(names.get(i)).setItems(actions, (d, which) -> {
+        new Dlg(this).setTitle(names.get(i)).setItems(actions, (d, which) -> {
             if (which == 0) rename(row);
             else if (which == 1) montageMoveSheet(row);
             else confirmDelete(row);
@@ -417,7 +416,7 @@ public class TwinActivity extends Activity {
     void montageMoveSheet(int i) {
         final Montage.Ch ch = mRows.get(i); final EditText e = new EditText(this);
         e.setInputType(android.text.InputType.TYPE_CLASS_NUMBER); e.setHint("الرقم الجديد");
-        new Watermark.Builder(this).setTitle("نقل القناة").setView(e).setPositiveButton("نقل", (d, w) -> {
+        new Dlg(this).setTitle("نقل القناة").setView(e).setPositiveButton("نقل", (d, w) -> {
             try { int p = Integer.parseInt(e.getText().toString().trim()) - 1; montage.move(ch, p); dirty = true; load(); }
             catch (Exception error) { Toast.makeText(this, "اكتب رقماً صحيحاً", Toast.LENGTH_SHORT).show(); }
         }).setNegativeButton("إلغاء", null).show();
@@ -442,7 +441,7 @@ public class TwinActivity extends Activity {
     void chmaxSheet(int i) {
         final int row = i;
         String[] actions = {"تعديل الاسم", "وضع في مفضلة", "نقل", "حذف"};
-        new Watermark.Builder(this).setTitle(names.get(i)).setItems(actions, (d, which) -> {
+        new Dlg(this).setTitle(names.get(i)).setItems(actions, (d, which) -> {
             if (which == 0) rename(row);
             else if (which == 1) favSheet(row);
             else if (which == 2) moveSheet(row);
@@ -453,7 +452,7 @@ public class TwinActivity extends Activity {
     void tllSheet(int i) {
         final int row = i; String hide = Tll.hidden(tllRows.get(i)) ? "إظهار" : "إخفاء";
         String[] actions = {"تعديل الاسم", "نقل", hide, "حذف"};
-        new Watermark.Builder(this).setTitle(names.get(i)).setItems(actions, (d, which) -> {
+        new Dlg(this).setTitle(names.get(i)).setItems(actions, (d, which) -> {
             if (which == 0) rename(row); else if (which == 1) tllMoveSheet(row);
             else if (which == 2) { Tll.setHidden(tllRows.get(row), !Tll.hidden(tllRows.get(row))); dirty = true; load(); }
             else confirmDelete(row);
@@ -462,7 +461,7 @@ public class TwinActivity extends Activity {
     void tllMoveSheet(int i) {
         final Tll.Channel ch = tllRows.get(i); final EditText e = new EditText(this);
         e.setInputType(android.text.InputType.TYPE_CLASS_NUMBER); e.setHint("الرقم الجديد");
-        new Watermark.Builder(this).setTitle("نقل القناة").setView(e).setPositiveButton("نقل", (d, w) -> {
+        new Dlg(this).setTitle("نقل القناة").setView(e).setPositiveButton("نقل", (d, w) -> {
             try { int p = Integer.parseInt(e.getText().toString().trim()) - 1; tll.move(ch, p); dirty = true; load(); }
             catch (Exception error) { Toast.makeText(this, "اكتب رقماً صحيحاً", Toast.LENGTH_SHORT).show(); }
         }).setNegativeButton("إلغاء", null).show();
@@ -470,7 +469,7 @@ public class TwinActivity extends Activity {
     void samsungSheet(int i) {
         final int row = i; final long id = rows.get(i)[0]; final boolean hidden = sats.get(i).contains("مخفي");
         String[] actions = {"تعديل الاسم", "نقل", hidden ? "إظهار" : "إخفاء", "حذف"};
-        new Watermark.Builder(this).setTitle(names.get(i)).setItems(actions, (d, which) -> {
+        new Dlg(this).setTitle(names.get(i)).setItems(actions, (d, which) -> {
             if (which == 0) rename(row); else if (which == 1) samsungMoveSheet(row);
             else if (which == 2) { sq.execSQL("update SRV set hidden=? where srvId=?", new Object[]{hidden ? 0 : 1, id}); dirty = true; load(); }
             else confirmDelete(row);
@@ -479,7 +478,7 @@ public class TwinActivity extends Activity {
     void samsungMoveSheet(int i) {
         final long id = rows.get(i)[0]; final EditText e = new EditText(this);
         e.setInputType(android.text.InputType.TYPE_CLASS_NUMBER); e.setHint("الرقم الجديد");
-        new Watermark.Builder(this).setTitle("نقل القناة").setView(e).setPositiveButton("نقل", (d, w) -> {
+        new Dlg(this).setTitle("نقل القناة").setView(e).setPositiveButton("نقل", (d, w) -> {
             try { int p = Integer.parseInt(e.getText().toString().trim()) - 1; moveSamsung(id, p); dirty = true; load(); }
             catch (Exception error) { Toast.makeText(this, "اكتب رقماً صحيحاً", Toast.LENGTH_SHORT).show(); }
         }).setNegativeButton("إلغاء", null).show();
@@ -499,7 +498,7 @@ public class TwinActivity extends Activity {
         String[] names = new String[chmax.favs.size() + 1];
         names[0] = "بدون مفضلة";
         for (int k = 0; k < chmax.favs.size(); k++) names[k + 1] = chmax.favs.get(k).getString("Name");
-        new Watermark.Builder(this).setTitle("المفضلة").setItems(names, (d, which) -> {
+        new Dlg(this).setTitle("المفضلة").setItems(names, (d, which) -> {
             chmax.setFav(ch, which - 1);
             dirty = true; load();
         }).show();
@@ -510,7 +509,7 @@ public class TwinActivity extends Activity {
         final EditText e = new EditText(this);
         e.setInputType(android.text.InputType.TYPE_CLASS_NUMBER);
         e.setHint("الرقم الجديد");
-        new Watermark.Builder(this).setTitle("نقل القناة").setView(e)
+        new Dlg(this).setTitle("نقل القناة").setView(e)
             .setPositiveButton("نقل", (d, w) -> {
                 try {
                     int p = Integer.parseInt(e.getText().toString().trim()) - 1;
@@ -559,18 +558,18 @@ public class TwinActivity extends Activity {
     void confirmDelete(int i) {
         if (montage != null) {
             final Montage.Ch ch = mRows.get(i);
-            new Watermark.Builder(this).setMessage("حذف \"" + names.get(i) + "\"؟")
+            new Dlg(this).setMessage("حذف \"" + names.get(i) + "\"؟")
                 .setPositiveButton("حذف", (d, w) -> { montage.delete(Collections.singletonList(ch)); dirty = true; load(); })
                 .setNegativeButton("إلغاء", null).show(); return;
         }
         if (tll != null) {
             final Tll.Channel ch = tllRows.get(i);
-            new Watermark.Builder(this).setMessage("حذف \"" + names.get(i) + "\"؟")
+            new Dlg(this).setMessage("حذف \"" + names.get(i) + "\"؟")
                 .setPositiveButton("حذف", (d, w) -> { tll.delete(Collections.singletonList(ch)); dirty = true; load(); })
                 .setNegativeButton("إلغاء", null).show(); return;
         }
         final long id = rows.get(i)[0];
-        new Watermark.Builder(this).setMessage("حذف \"" + names.get(i) + "\"؟")
+        new Dlg(this).setMessage("حذف \"" + names.get(i) + "\"؟")
             .setPositiveButton("حذف", (d, w) -> deleteIds(Collections.singletonList(id)))
             .setNegativeButton("إلغاء", null).show();
     }
@@ -579,7 +578,7 @@ public class TwinActivity extends Activity {
         String[] actions = SqChan.canMove(fam) ? new String[]{"تعديل الاسم", "نقل", "حذف"}
                 : SqChan.canRenumber(fam) ? new String[]{"تعديل الاسم", "تغيير رقم القناة", "حذف"}
                 : new String[]{"تعديل الاسم", "حذف"};
-        new Watermark.Builder(this).setTitle(names.get(i)).setItems(actions, (d, which) -> {
+        new Dlg(this).setTitle(names.get(i)).setItems(actions, (d, which) -> {
             if (which == 0) rename(row);
             else if (which == actions.length - 1) confirmDelete(row);
             else if (SqChan.canMove(fam)) sqMoveSheet(row);
@@ -592,7 +591,7 @@ public class TwinActivity extends Activity {
         final EditText e = new EditText(this);
         e.setInputType(android.text.InputType.TYPE_CLASS_NUMBER);
         e.setHint("الرقم الجديد");
-        new Watermark.Builder(this).setTitle("نقل القناة").setView(e).setPositiveButton("نقل", (d, w) -> {
+        new Dlg(this).setTitle("نقل القناة").setView(e).setPositiveButton("نقل", (d, w) -> {
             try {
                 int pos = Integer.parseInt(e.getText().toString().trim()) - 1;
                 SqChan.move(adb, fam, it.id, pos);
@@ -606,7 +605,7 @@ public class TwinActivity extends Activity {
         final EditText e = new EditText(this);
         e.setInputType(android.text.InputType.TYPE_CLASS_NUMBER);
         e.setHint("رقم القناة");
-        new Watermark.Builder(this).setTitle("تغيير رقم القناة").setView(e).setPositiveButton("حفظ", (d, w) -> {
+        new Dlg(this).setTitle("تغيير رقم القناة").setView(e).setPositiveButton("حفظ", (d, w) -> {
             try {
                 int num = Integer.parseInt(e.getText().toString().trim());
                 if (num <= 0) throw new NumberFormatException();
@@ -706,7 +705,7 @@ public class TwinActivity extends Activity {
             all.addAll(SqChan.load(adb, fam, true));
             for (SqChan.Item it : all) if (Arab.isTest(it.name) || Arab.isAdult(it.name)) victims.add(it);
             if (victims.isEmpty()) { Toast.makeText(this, "لا توجد قنوات اختبار أو للكبار", Toast.LENGTH_SHORT).show(); return; }
-            new Watermark.Builder(this).setMessage("حذف " + victims.size() + " قناة (اختبار وللكبار)؟")
+            new Dlg(this).setMessage("حذف " + victims.size() + " قناة (اختبار وللكبار)؟")
                 .setPositiveButton("حذف", (d, w) -> { SqChan.delete(adb, fam, victims); dirty = true; load(); })
                 .setNegativeButton("إلغاء", null).show();
             return;
@@ -714,20 +713,20 @@ public class TwinActivity extends Activity {
         if (tll != null) {
             final List<Tll.Channel> victims = new ArrayList<>(); for (Tll.Channel ch : tll.channels) { String n = Tll.name(ch); if (Arab.isTest(n) || Arab.isAdult(n)) victims.add(ch); }
             if (victims.isEmpty()) { Toast.makeText(this, "لا توجد قنوات اختبار أو للكبار", Toast.LENGTH_SHORT).show(); return; }
-            new Watermark.Builder(this).setMessage("حذف " + victims.size() + " قناة (اختبار وللكبار)؟").setPositiveButton("حذف", (d, w) -> { tll.delete(victims); dirty = true; load(); }).setNegativeButton("إلغاء", null).show(); return;
+            new Dlg(this).setMessage("حذف " + victims.size() + " قناة (اختبار وللكبار)؟").setPositiveButton("حذف", (d, w) -> { tll.delete(victims); dirty = true; load(); }).setNegativeButton("إلغاء", null).show(); return;
         }
         if (samsungZip != null) {
             final List<Long> ids = new ArrayList<>(); Cursor c = sq.rawQuery("select srvId, srvName from SRV", null);
             while (c.moveToNext()) { String n = c.isNull(1) ? "" : Tll.swapDecode(c.getString(1)); if (Arab.isTest(n) || Arab.isAdult(n)) ids.add(c.getLong(0)); } c.close();
             if (ids.isEmpty()) { Toast.makeText(this, "لا توجد قنوات اختبار أو للكبار", Toast.LENGTH_SHORT).show(); return; }
-            new Watermark.Builder(this).setMessage("حذف " + ids.size() + " قناة (اختبار وللكبار)؟").setPositiveButton("حذف", (d, w) -> deleteIds(ids)).setNegativeButton("إلغاء", null).show(); return;
+            new Dlg(this).setMessage("حذف " + ids.size() + " قناة (اختبار وللكبار)؟").setPositiveButton("حذف", (d, w) -> deleteIds(ids)).setNegativeButton("إلغاء", null).show(); return;
         }
         if (chmax != null) {
             final List<Chmax.Obj> victims = new ArrayList<>();
             for (Chmax.Obj ch : chmax.tv) { String n = Chmax.name(ch); if (Arab.isTest(n) || Arab.isAdult(n)) victims.add(ch); }
             for (Chmax.Obj ch : chmax.radio) { String n = Chmax.name(ch); if (Arab.isTest(n) || Arab.isAdult(n)) victims.add(ch); }
             if (victims.isEmpty()) { Toast.makeText(this, "لا توجد قنوات اختبار أو للكبار", Toast.LENGTH_SHORT).show(); return; }
-            new Watermark.Builder(this).setMessage("حذف " + victims.size() + " قناة (اختبار وللكبار)؟")
+            new Dlg(this).setMessage("حذف " + victims.size() + " قناة (اختبار وللكبار)؟")
                 .setPositiveButton("حذف", (d, w) -> { chmax.delete(victims); dirty = true; load(); }).setNegativeButton("إلغاء", null).show();
             return;
         }
@@ -736,7 +735,7 @@ public class TwinActivity extends Activity {
         while (c.moveToNext()) { String n = c.getString(1); if (Arab.isTest(n) || Arab.isAdult(n)) ids.add(c.getLong(0)); }
         c.close();
         if (ids.isEmpty()) { Toast.makeText(this, "لا توجد قنوات اختبار أو للكبار", Toast.LENGTH_SHORT).show(); return; }
-        new Watermark.Builder(this).setMessage("حذف " + ids.size() + " قناة (اختبار وللكبار) من كل الأقمار؟")
+        new Dlg(this).setMessage("حذف " + ids.size() + " قناة (اختبار وللكبار) من كل الأقمار؟")
             .setPositiveButton("حذف", (d, w) -> deleteIds(ids)).setNegativeButton("إلغاء", null).show();
     }
 
@@ -745,7 +744,7 @@ public class TwinActivity extends Activity {
         e.setText(fileName == null ? "ملف توين" : fileName);
         e.setHint("اسم النسخة");
         e.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
-        new Watermark.Builder(this).setTitle("حفظ نسخة في ملفاتي")
+        new Dlg(this).setTitle("حفظ نسخة في ملفاتي")
             .setMessage("سنحفظ نسخة جديدة داخل التطبيق. الملف الأصلي لا يتغير.")
             .setView(e)
             .setPositiveButton("حفظ", (d, w) -> {
@@ -801,7 +800,7 @@ public class TwinActivity extends Activity {
     }
 
     void leaveTwinScreen() {
-        if (dirty) new Watermark.Builder(this).setMessage("الرجوع بدون حفظ؟")
+        if (dirty) new Dlg(this).setMessage("الرجوع بدون حفظ؟")
             .setPositiveButton("رجوع", (d, w) -> finish()).setNegativeButton("بقاء", null).show();
         else finish();
     }

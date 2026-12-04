@@ -1,4 +1,8 @@
 build/
 *.jks
 *.keystore
+*.der
+*.pem
 local.properties
+keystore-password.txt
+__pycache__/

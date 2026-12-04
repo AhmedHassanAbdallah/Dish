@@ -8,8 +8,10 @@ import android.view.View;
 public class RemoteView extends View {
     final int kind; // 0 sunplus, 1 gx, 2 hisilicon
     final int accent;
+    final String label;
     final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
-    public RemoteView(Context c, int kind, int accent) { super(c); this.kind = kind; this.accent = accent; }
+    public RemoteView(Context c, int kind, int accent) { this(c, kind, accent, null); }
+    public RemoteView(Context c, int kind, int accent, String label) { super(c); this.kind = kind; this.accent = accent; this.label = label; }
 
     @Override
     protected void onDraw(Canvas c) {
@@ -46,6 +48,18 @@ public class RemoteView extends View {
             p.setColor(accent);
             c.drawRoundRect(new RectF(x + bw * 0.15f, y + bh * 0.58f, x + bw * 0.85f, y + bh * 0.62f), 8, 8, p);
             grid(c, x, y + bh * 0.66f, bw, bh * 0.24f, 4, 2, 0xFF6B6286);
+        }
+        if (label != null && !label.isEmpty()) {
+            // receiver type printed at the bottom of the remote, shrunk to fit its width
+            p.setColor(0xFFFFFFFF);
+            p.setTextAlign(Paint.Align.CENTER);
+            p.setFakeBoldText(true);
+            float size = bw * 0.2f;
+            p.setTextSize(size);
+            while (size > 6f && p.measureText(label) > bw * 0.82f) { size -= 1f; p.setTextSize(size); }
+            float ty = y + bh * 0.945f - ((p.descent() + p.ascent()) / 2f);
+            c.drawText(label, x + bw / 2f, ty, p);
+            p.setFakeBoldText(false);
         }
     }
 

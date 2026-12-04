@@ -69,16 +69,18 @@ public class Arab {
         if (n.isEmpty() || n.matches("(?s).*[\\u0600-\\u06FF].*")) return null;
         boolean hd = Pattern.compile("(?i)\\bhd\\b").matcher(n).find();
         boolean has4k = Pattern.compile("(?i)\\b4k\\b").matcher(n).find();
+        String learned = Learned.get(n);
+        if (learned != null && !learned.isEmpty()) return learned;
         String k = norm(n);
         k = k.replaceAll("(hd|sd|4k)$", "");
         String digits = "";
         Matcher m = Pattern.compile("^(.*?)(\\d+)$").matcher(k);
         String base = k;
-        String v = D.get(k);
+        String v = lookup(k);
         if (v == null && m.matches()) {
             base = m.group(1);
             digits = m.group(2);
-            v = D.get(base);
+            v = lookup(base);
         }
         if (v == null) return null;
         StringBuilder sb = new StringBuilder(v);
@@ -87,7 +89,37 @@ public class Arab {
         return sb.toString();
     }
 
-    static final Pattern TEST = Pattern.compile("(?iu)^\\s*(test(card)?\\b.*|test[ _-]?card.*|service[ _-]?\\d.*|service\\s*|spare\\b.*|demo\\b.*|null|no name|unknown|empty|legacy.*)?\\s*$");
+    /** Tatweel (ـ) stretching in the arabize preview is off unless config.json turns it on. */
+    public static final boolean TATWEEL_DEFAULT = false;
+
+    static final Pattern ARABIC = Pattern.compile("[\\u0600-\\u06FF\\u0750-\\u077F\\uFB50-\\uFDFF\\uFE70-\\uFEFF]");
+
+    public static boolean looksArabic(String s) { return s != null && ARABIC.matcher(s).find(); }
+
+    /** Extra words from config.json ("arabize.words") win over the built-in dictionary. */
+    static Object wordsSrc;
+    static Map<String, String> words = new HashMap<>();
+
+    static synchronized String lookup(String k) {
+        Object src = RemoteConfig.at("arabize.words");
+        if (src != wordsSrc) {
+            wordsSrc = src;
+            Map<String, String> w = new HashMap<>();
+            if (src instanceof org.json.JSONObject) {
+                org.json.JSONObject o = (org.json.JSONObject) src;
+                for (Iterator<String> it = o.keys(); it.hasNext(); ) {
+                    String key = it.next();
+                    String val = o.optString(key, "");
+                    if (!val.isEmpty()) w.put(norm(key), val);
+                }
+            }
+            words = w;
+        }
+        String v = words.get(k);
+        return v != null ? v : D.get(k);
+    }
+
+    static final Pattern TEST =Pattern.compile("(?iu)^\\s*(test(card)?\\b.*|test[ _-]?card.*|service[ _-]?\\d.*|service\\s*|spare\\b.*|demo\\b.*|null|no name|unknown|empty|legacy.*)?\\s*$");
     static final Pattern ADULT = Pattern.compile("(?iu)(xxx|porn|adult|erotic|playboy|hustler|penthouse|barely legal|brazzers|dorcel|red ?light|\\bsex\\b|sexy|سكس|جنس|اباح|إباح|للكبار)");
 
     public static boolean isTest(String n) { return TEST.matcher(n).matches(); }

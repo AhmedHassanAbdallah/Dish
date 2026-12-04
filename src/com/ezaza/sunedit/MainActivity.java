@@ -93,7 +93,6 @@ public class MainActivity extends Activity {
         root.setFitsSystemWindows(true);
         setContentView(root);
         Theme.applyWindow(this);
-        Watermark.addToActivity(this);
         if (Build.VERSION.SDK_INT >= 33) {
             getOnBackInvokedDispatcher().registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, new OnBackInvokedCallback() {
                 @Override public void onBackInvoked() { leaveMainScreen(); }
@@ -126,7 +125,7 @@ public class MainActivity extends Activity {
             RcvSync.prefs(this).edit().putString("banner_day", today).apply();
             runOnUiThread(() -> {
                 if (isFinishing() || isDestroyed()) return;
-                new Watermark.Builder(this).setTitle("ملفات ريسيفرات جديدة")
+                new Dlg(this).setTitle("ملفات ريسيفرات جديدة")
                     .setMessage(RcvSync.summary(rd))
                     .setPositiveButton("حدّث دلوقتي", (d, w) -> updateFiles())
                     .setNegativeButton("بعدين", null).show();
@@ -174,7 +173,7 @@ public class MainActivity extends Activity {
             if (!stale.isEmpty()) {
                 runOnUiThread(() -> {
                     if (isFinishing() || isDestroyed()) return;
-                    new Watermark.Builder(this).setTitle("تحديث ملفات القنوات")
+                    new Dlg(this).setTitle("تحديث ملفات القنوات")
                         .setMessage("فيه " + stale.size() + " ملفات قنوات جديدة على GitHub. نزّلها دلوقتي؟" + (filesNew.isEmpty() ? "" : "\n\nالتحديث: " + filesNew))
                         .setPositiveButton("نزّل دلوقتي", (d, w) -> updateFiles())
                         .setNegativeButton("بعدين", null)
@@ -183,7 +182,7 @@ public class MainActivity extends Activity {
             } else if (cur > 0 && apkVersion > cur) {
                 runOnUiThread(() -> {
                     if (isFinishing() || isDestroyed()) return;
-                    new Watermark.Builder(this).setTitle("نسخة جديدة من البرنامج")
+                    new Dlg(this).setTitle("نسخة جديدة من البرنامج")
                         .setMessage("فيه نسخة أحدث من البرنامج على GitHub. تحب تنزّلها دلوقتي؟" + (latestVersion > 0 ? "\n\nالنسخة الجديدة: " + latestVersion : "") + (whatsNew.isEmpty() ? "" : "\n\nالجديد فيها: " + whatsNew))
                         .setPositiveButton("حدّث دلوقتي", (d, w) -> openUrl(apkUrl))
                         .setNegativeButton("بعدين", null)
@@ -252,7 +251,7 @@ public class MainActivity extends Activity {
         box.addView(input, ep);
         if (!needsCode) input.setVisibility(View.GONE);
         String title = v.state == License.BANNED ? "النسخة دي متوقفة" : v.state == License.STOPPED ? "التطبيق متوقف" : "التفعيل مطلوب";
-        Watermark.Builder b = new Watermark.Builder(this);
+        Dlg b = new Dlg(this);
         b.setTitle(title);
         b.setView(box);
         if (needsCode) b.setPositiveButton("تفعيل", null);
@@ -298,7 +297,7 @@ public class MainActivity extends Activity {
         LinearLayout.LayoutParams ep = lp(-1, -2, 0);
         ep.topMargin = dp(12);
         box.addView(input, ep);
-        Watermark.Builder b = new Watermark.Builder(this);
+        Dlg b = new Dlg(this);
         b.setTitle("تفعيل التطبيق");
         b.setView(box);
         b.setPositiveButton("تفعيل", null);
@@ -327,7 +326,7 @@ public class MainActivity extends Activity {
             long left = Math.max(0, (exp - License.trustedNow(this)) / 86400000L);
             body = "النوع: " + License.typeName(t) + "\nينتهي: " + License.dateOf(exp) + "\nباقي " + left + " يوم";
         }
-        new Watermark.Builder(this).setTitle("تم التفعيل بنجاح ✓")
+        new Dlg(this).setTitle("تم التفعيل بنجاح ✓")
             .setMessage(body)
             .setPositiveButton("تمام", null).show();
     }
@@ -370,12 +369,11 @@ public class MainActivity extends Activity {
         String title = mode == 0
                 ? RemoteConfig.title("update.gate_title", "لازم تحدّث البرنامج", nv > 0 ? nv : cur)
                 : "البحث عن تحديث";
-        Watermark.Builder wb = new Watermark.Builder(this);
+        Dlg wb = new Dlg(this);
         wb.setTitle(title).setView(sv);
         if (!newest) wb.setPositiveButton(mode == 0 ? "تحديث الآن" : "تحديث الآن", (d, w) -> openUrl(url));
         if (mode != 0) wb.setNegativeButton("لاحقًا", null);
         AlertDialog d = wb.show();
-        Watermark.solidCard(d);
         if (mode == 0) {
             d.setCancelable(false);
             d.setCanceledOnTouchOutside(false);
@@ -502,7 +500,7 @@ public class MainActivity extends Activity {
                 : m.optString("apk_url", "https://github.com/AhmedHassanAbdallah/Dish/releases/latest");
         int av = m == null ? 0 : m.optInt("apk_version", 0);
         if (av <= 0) av = latestVersion;
-        new Watermark.Builder(this).setTitle("تحديث جديد متاح")
+        new Dlg(this).setTitle("تحديث جديد متاح")
             .setMessage("النسخة V." + av + " جاهزة — اضغط للتحديث")
             .setPositiveButton("حدّث دلوقتي", (d, w) -> openUrl(url))
             .setNegativeButton("بعدين", null).show();
@@ -675,7 +673,7 @@ public class MainActivity extends Activity {
         cp.setMargins(dp(8), 0, 0, 0);
         ft.addView(c, cp);
         box.addView(ft);
-        d.setContentView(Watermark.wrap(this, box, false, tall));
+        d.setContentView(box);
         Window w = d.getWindow();
         w.setBackgroundDrawable(new ColorDrawable(0));
         d.show();
@@ -882,7 +880,7 @@ public class MainActivity extends Activity {
                 else if ("lgtv".equals(cs.id())) smartTvSheet("lg");
                 else if ("samsungtv".equals(cs.id())) smartTvSheet("samsung");
                 else if (cs.active()) { chipset = cs; showOpen(); }
-                else new Watermark.Builder(this).setMessage("قريباً، جاري الإضافة...").setPositiveButton("حسناً", null).show();
+                else new Dlg(this).setMessage("قريباً، جاري الإضافة...").setPositiveButton("حسناً", null).show();
             });
             l.addView(cd);
         }
@@ -935,7 +933,7 @@ public class MainActivity extends Activity {
 
     void themeSheet() {
         String[] names = {"تلقائي", "فاتح", "داكن"};
-        new Watermark.Builder(this).setTitle("المظهر").setSingleChoiceItems(names, Theme.mode(this), (d, which) -> {
+        new Dlg(this).setTitle("المظهر").setSingleChoiceItems(names, Theme.mode(this), (d, which) -> {
             getSharedPreferences("s", 0).edit().putInt("themeMode", which).apply();
             LauncherIcon.sync(this);
             d.dismiss();
@@ -1040,7 +1038,7 @@ public class MainActivity extends Activity {
         consent.setGravity(Gravity.CENTER);
         consent.setPadding(0, dp(10), 0, 0);
         box.addView(consent);
-        Watermark.Builder b = new Watermark.Builder(this);
+        Dlg b = new Dlg(this);
         b.setTitle("بياناتك");
         b.setView(box);
         b.setPositiveButton("تمام", null);
@@ -1161,7 +1159,7 @@ public class MainActivity extends Activity {
     void saveCurrentLibraryPrompt() {
         if (db == null) { toast("افتح ملفاً أولاً"); return; }
         EditText input = edit(fileName, "اسم النسخة", InputType.TYPE_CLASS_TEXT);
-        new Watermark.Builder(this).setTitle("حفظ نسخة في ملفاتي")
+        new Dlg(this).setTitle("حفظ نسخة في ملفاتي")
             .setMessage("سنحفظ نسخة جديدة داخل التطبيق. الملف الأصلي لا يتغير.")
             .setView(input)
             .setPositiveButton("حفظ", (dialog, which) -> {
@@ -1175,7 +1173,7 @@ public class MainActivity extends Activity {
     void saveGxLibraryPrompt() {
         if (gxWork == null) { toast("افتح ملف GX أولاً"); return; }
         EditText input = edit(gxFileName, "اسم النسخة", InputType.TYPE_CLASS_TEXT);
-        new Watermark.Builder(this).setTitle("حفظ نسخة في ملفاتي")
+        new Dlg(this).setTitle("حفظ نسخة في ملفاتي")
             .setMessage("سنحفظ نسخة جديدة داخل التطبيق. الملف الأصلي لا يتغير.")
             .setView(input)
             .setPositiveButton("حفظ", (dialog, which) -> {
@@ -1227,7 +1225,7 @@ public class MainActivity extends Activity {
 
     void renameLibraryEntry(Library.Entry e, Dialog[] dlg) {
         EditText input = edit(e.name, "اسم النسخة", InputType.TYPE_CLASS_TEXT);
-        new Watermark.Builder(this).setTitle("تغيير الاسم").setView(input)
+        new Dlg(this).setTitle("تغيير الاسم").setView(input)
             .setPositiveButton("حفظ", (dialog, which) -> {
                 try {
                     Library.rename(this, e, input.getText().toString());
@@ -1238,7 +1236,7 @@ public class MainActivity extends Activity {
     }
 
     void deleteLibraryEntry(Library.Entry e, Dialog[] dlg) {
-        new Watermark.Builder(this).setTitle("حذف الملف")
+        new Dlg(this).setTitle("حذف الملف")
             .setMessage("سيُحذف هذا الملف من ملفاتي فقط. الملف الأصلي خارج التطبيق لا يتغير.")
             .setPositiveButton("حذف", (dialog, which) -> {
                 try {
@@ -1560,7 +1558,7 @@ public class MainActivity extends Activity {
             int index=all.indexOf(names.getItem(position));if(index<0)return;
             String current=index<gx.tv.size()?gx.tv.get(index):gx.radio.get(index-gx.tv.size());
             EditText input=edit(current,"الاسم الجديد",InputType.TYPE_CLASS_TEXT);
-            new Watermark.Builder(this).setTitle("نفس طول الاسم القديم فقط")
+            new Dlg(this).setTitle("نفس طول الاسم القديم فقط")
                 .setMessage("الحد الدقيق: "+gx.capacity(index)+" بايت. الأسماء الإنجليزية تبقى إنجليزية. لن نقطع الاسم أو نغير باقي بيانات القناة.")
                 .setView(input).setPositiveButton("تطبيق",(dialog,which)->{
                     try{gx.rename(index,input.getText().toString());showGxNames(gx);}catch(Exception error){toast(error.getMessage());}
@@ -2084,13 +2082,13 @@ public class MainActivity extends Activity {
         }
         ScrollView sv = new ScrollView(this);
         sv.addView(body);
-        new Watermark.Builder(this).setTitle(UPDATE_TITLE_TPL.replace("{version}", String.valueOf(appVersionCode()))).setView(sv).setPositiveButton("حسناً", null).show();
+        new Dlg(this).setTitle(UPDATE_TITLE_TPL.replace("{version}", String.valueOf(appVersionCode()))).setView(sv).setPositiveButton("حسناً", null).show();
     }
 
     void updateFiles() {
         if (updating) return;
         updating = true;
-        final android.app.AlertDialog progress = new Watermark.Builder(this).setTitle("تحديث ملفات القنوات").setMessage("بنبحث عن ملفات جديدة...").show();
+        final android.app.AlertDialog progress = new Dlg(this).setTitle("تحديث ملفات القنوات").setMessage("بنبحث عن ملفات جديدة...").show();
         Thread t = new Thread(() -> {
             final FileUpdate.Result r = FileUpdate.check(this);
             String rxs = "";
@@ -2109,9 +2107,9 @@ public class MainActivity extends Activity {
             runOnUiThread(() -> {
                 updating = false;
                 progress.dismiss();
-                if (r.offline) new Watermark.Builder(this).setMessage("تعذّر الاتصال. تأكد من الإنترنت ثم حاول مرة أخرى.").setPositiveButton("حسناً", null).show();
-                else if (!r.ok) new Watermark.Builder(this).setMessage("تعذّر التحديث: " + r.error).setPositiveButton("حسناً", null).show();
-                else if (r.updated.isEmpty() && fnl.total == 0) new Watermark.Builder(this).setMessage("كل الملفات محدّثة، لا يوجد جديد.").setPositiveButton("حسناً", null).show();
+                if (r.offline) new Dlg(this).setMessage("تعذّر الاتصال. تأكد من الإنترنت ثم حاول مرة أخرى.").setPositiveButton("حسناً", null).show();
+                else if (!r.ok) new Dlg(this).setMessage("تعذّر التحديث: " + r.error).setPositiveButton("حسناً", null).show();
+                else if (r.updated.isEmpty() && fnl.total == 0) new Dlg(this).setMessage("كل الملفات محدّثة، لا يوجد جديد.").setPositiveButton("حسناً", null).show();
                 else showUpdated(rx, fnl, r.updated);
             });
         }, "file-update");
@@ -2235,7 +2233,7 @@ public class MainActivity extends Activity {
             else if (FlashDump.looks(raw)) { uni = Uni.fromSunplus(FlashDump.read(raw)); inFmt = "قراءة فلاش (صن بلص)"; }
             else { uni = Uni.fromSunplus(Db.parse(raw)); inFmt = "صن بلص"; }
         } catch (Exception e) {
-            new Watermark.Builder(this).setTitle("تحويل الصيغة").setMessage("الملف غير مدعوم للتحويل. الصيغ المدعومة: صن بلص وCHMax وHiSilicon وGX (أسماء فقط).").setPositiveButton("حسناً", null).show();
+            new Dlg(this).setTitle("تحويل الصيغة").setMessage("الملف غير مدعوم للتحويل. الصيغ المدعومة: صن بلص وCHMax وHiSilicon وGX (أسماء فقط).").setPositiveButton("حسناً", null).show();
             return;
         }
         final java.util.List<String> opts = new java.util.ArrayList<>();
@@ -2261,7 +2259,7 @@ public class MainActivity extends Activity {
             body.addView(o, op);
         }
         // system AlertDialog: centered by default, no window-attribute patching
-        dh[0] = new Watermark.Builder(this).setTitle("تحويل الصيغة").setView(body).setNegativeButton("إلغاء", null).show();
+        dh[0] = new Dlg(this).setTitle("تحويل الصيغة").setView(body).setNegativeButton("إلغاء", null).show();
     }
 
     void doConvert(Uni uni, String inFmt, String name, String outLabel, int kind) {
@@ -2302,7 +2300,7 @@ public class MainActivity extends Activity {
             op.setMargins(0, dp(4), 0, dp(4));
             body.addView(o, op);
         }
-        dh[0] = new Watermark.Builder(this).setTitle("HiSilicon").setView(body).setNegativeButton("إلغاء", null).show();
+        dh[0] = new Dlg(this).setTitle("HiSilicon").setView(body).setNegativeButton("إلغاء", null).show();
     }
 
     // ---------- دمج ملفات القنوات ----------
@@ -2322,7 +2320,7 @@ public class MainActivity extends Activity {
         lp.setMargins(0, dp(4), 0, dp(4));
         body.addView(lib, lp);
         body.addView(ext, new LinearLayout.LayoutParams(-1, -2));
-        dh[0] = new Watermark.Builder(this).setTitle("دمج ملفات القنوات").setView(body)
+        dh[0] = new Dlg(this).setTitle("دمج ملفات القنوات").setView(body)
                 .setNegativeButton("إلغاء", null).show();
     }
 
@@ -2379,7 +2377,7 @@ public class MainActivity extends Activity {
         ScrollView sv = new ScrollView(this);
         sv.addView(b);
         final AlertDialog[] dh = new AlertDialog[1];
-        Watermark.Builder wb = new Watermark.Builder(this);
+        Dlg wb = new Dlg(this);
         wb.setTitle("مكتبة الملفات").setView(sv).setNegativeButton("إلغاء", null)
           .setPositiveButton("دمج المختار", (d, w) -> {
               java.util.List<String[]> chosen = new java.util.ArrayList<>();
@@ -2452,7 +2450,7 @@ public class MainActivity extends Activity {
         h.setPadding(0, dp(12), 0, dp(2));
         body.addView(h);
         body.addView(tv("GX .db: أسماء بدون ترددات\nTwin .db و nsvc: يُعدَّلان مباشرة\nمونتاج: بدون قارئ للملف\nLG TLL و Samsung ZIP: بدون كاتب\nدامب الفلاش: مش ملف قنوات", 12, Theme.MUT, false));
-        dh[0] = new Watermark.Builder(this).setTitle("دمج ملفات القنوات").setView(body).setNegativeButton("إلغاء", null).show();
+        dh[0] = new Dlg(this).setTitle("دمج ملفات القنوات").setView(body).setNegativeButton("إلغاء", null).show();
     }
 
     void pickMergeFiles(int fmt) {
@@ -2634,7 +2632,7 @@ public class MainActivity extends Activity {
             }
             if (req == REQ_INSPECT) {
                 byte[] raw=readAll(u,30_000_000);
-                new Watermark.Builder(this).setTitle("فحص الملف").setMessage(inspectReport(raw,nameOf(u))).setPositiveButton("إغلاق",null).show();
+                new Dlg(this).setTitle("فحص الملف").setMessage(inspectReport(raw,nameOf(u))).setPositiveButton("إغلاق",null).show();
                 return;
             }
             if (req == REQ_CONV_PICK) {
@@ -2647,7 +2645,7 @@ public class MainActivity extends Activity {
                 byte[] out = convPending; convPending = null;
                 try (OutputStream stream = getContentResolver().openOutputStream(u, "wt")) { stream.write(out); }
                 Proxy.bump(this, "convert." + convLabel);
-                new Watermark.Builder(this).setTitle("تم التحويل").setMessage(convReport).setPositiveButton("حسناً", null).show();
+                new Dlg(this).setTitle("تم التحويل").setMessage(convReport).setPositiveButton("حسناً", null).show();
                 return;
             }
             if (req == REQ_MERGE_SAVE) {
@@ -2655,12 +2653,12 @@ public class MainActivity extends Activity {
                 byte[] out = mergePending; mergePending = null;
                 try (OutputStream stream = getContentResolver().openOutputStream(u, "wt")) { stream.write(out); }
                 toast("تم حفظ " + mergeName);
-                new Watermark.Builder(this).setTitle("تم الحفظ").setMessage(mergeReport + "\n\n" + mergeName).setPositiveButton("حسناً", null).show();
+                new Dlg(this).setTitle("تم الحفظ").setMessage(mergeReport + "\n\n" + mergeName).setPositiveButton("حسناً", null).show();
                 return;
             }
             if (req == REQ_OPEN) {
                 byte[] raw = readAll(u, 30_000_000);
-                if (HisiNsvc.looksLike(raw)) {
+                if (HisiNsvc.looksLike(raw) || (chipset instanceof HisiDbChipset && Detect.prefix(raw, "SQLite format 3\0"))) {
                     Proxy.bump(this, "open.hisidb");
                     java.io.File f = new java.io.File(getCacheDir(), "hisidb_work.nsvc");
                     java.io.FileOutputStream fo = new java.io.FileOutputStream(f);
@@ -2745,14 +2743,14 @@ public class MainActivity extends Activity {
                         sel.clear(); undo.clear(); dirty = false; mode = 0; satFilter = -1; query = "";
                         fScr = 0; fHd = 0; fFav = -1;
                         showEditor();
-                        new Watermark.Builder(this).setTitle("قراءة فلاش")
+                        new Dlg(this).setTitle("قراءة فلاش")
                             .setMessage("هذا الملف قراءة كاملة لفلاش الريسيفر، فاستخرجنا منه القنوات وفتحناها كملف قنوات عادي.\n\nلو حفظت الآن، الحفظ يكون ملف db15 عادي وليس نسخة فلاش. الملف الأصلي لا يتغير.")
                             .setPositiveButton("حسناً", null).show();
                     } catch (Exception error) { toast("خطأ: " + error.getMessage()); }
                     return;
                 }
                 if (!chipset.detect(raw)) {
-                    new Watermark.Builder(this).setTitle("الملف غير مدعوم").setMessage(inspectReport(raw,nameOf(u))).setPositiveButton("حسناً", null).show();
+                    new Dlg(this).setTitle("الملف غير مدعوم").setMessage(inspectReport(raw,nameOf(u))).setPositiveButton("حسناً", null).show();
                     return;
                 }
                 Proxy.bump(this, "open." + chipset.id());
@@ -3159,7 +3157,6 @@ public class MainActivity extends Activity {
         pd.setMax(urls.size());
         pd.setCancelable(true);
         pd.show();
-        Watermark.addToDialog(pd);
         final boolean[] stop = {false};
         pd.setOnCancelListener(d -> stop[0] = true);
         Thread lt = new Thread(() -> {
@@ -3176,8 +3173,8 @@ public class MainActivity extends Activity {
             final boolean offline = ok == 0 && fail >= 5;
             runOnUiThread(() -> {
                 pd.dismiss();
-                if (offline) { new Watermark.Builder(this).setMessage("تعذّر التحميل. تأكد من اتصال الإنترنت ثم حاول مرة أخرى.").setPositiveButton("حسناً", null).show(); return; }
-                new Watermark.Builder(this).setMessage("انتهى التحميل: " + fok + " صورة جاهزة" + (ffail > 0 ? "، وتعذّر " + ffail : "") + ".\nالقنوات المطابقة: " + fm + " من " + ft + ". الباقي يظهر بحرف أول بدل الصورة.").setPositiveButton("حسناً", null).show();
+                if (offline) { new Dlg(this).setMessage("تعذّر التحميل. تأكد من اتصال الإنترنت ثم حاول مرة أخرى.").setPositiveButton("حسناً", null).show(); return; }
+                new Dlg(this).setMessage("انتهى التحميل: " + fok + " صورة جاهزة" + (ffail > 0 ? "، وتعذّر " + ffail : "") + ".\nالقنوات المطابقة: " + fm + " من " + ft + ". الباقي يظهر بحرف أول بدل الصورة.").setPositiveButton("حسناً", null).show();
                 if (adapter != null) adapter.notifyDataSetChanged();
             });
         });
@@ -3242,7 +3239,7 @@ public class MainActivity extends Activity {
         cl.setOnClickListener(v -> d.dismiss());
         ft.addView(cl);
         box.addView(ft);
-        d.setContentView(Watermark.wrap(this, box, true, true));
+        d.setContentView(box);
         d.show();
         upd.run();
     }
@@ -3336,7 +3333,7 @@ public class MainActivity extends Activity {
     }
 
     void scanChecklist() {
-        new Watermark.Builder(this).setTitle("بعد الحفظ: ماذا تفعل على الريسيفر")
+        new Dlg(this).setTitle("بعد الحفظ: ماذا تفعل على الريسيفر")
             .setMessage("1) انسخ الملف الجديد إلى الريسيفر بالطريقة المعتادة.\n\n" +
                 "2) شغّل مسح (Scan) على الريسيفر للترددات الجديدة التي أضفتها. معرّفات الصوت والفيديو (PID) تأتي من الريسيفر وليست من الملف.\n\n" +
                 "3) راجع القنوات الجديدة وتأكد أنها تعمل.\n\n" +
@@ -3346,7 +3343,7 @@ public class MainActivity extends Activity {
     }
 
     void addTpChoice() {
-        new Watermark.Builder(this).setItems(new String[]{"إضافة تردد واحد", "لصق قائمة ترددات أو ملف نصي"}, (d, w) -> {
+        new Dlg(this).setItems(new String[]{"إضافة تردد واحد", "لصق قائمة ترددات أو ملف نصي"}, (d, w) -> {
             if (w == 0) tpSheet(null, true); else importDlg();
         }).show();
     }
@@ -3511,7 +3508,7 @@ public class MainActivity extends Activity {
         final String[] names = new String[db.sats.size() + 1];
         names[0] = "كل الأقمار";
         for (int i = 0; i < db.sats.size(); i++) names[i + 1] = Arab.clean(db.satName(i)) + "  " + Tp.posString(db.sats.get(i)) + "  (" + chCountForSat(i) + ")";
-        new Watermark.Builder(this).setTitle("اختر القمر").setItems(names, (d, w) -> {
+        new Dlg(this).setTitle("اختر القمر").setItems(names, (d, w) -> {
             satFilter = w - 1;
             refresh();
         }).show();
@@ -3619,7 +3616,7 @@ public class MainActivity extends Activity {
     void favDlg() {
         final List<byte[]> s = selected();
         if (s.isEmpty() || mode == 2) { toast("حدّد قنوات أولاً"); return; }
-        new Watermark.Builder(this).setTitle("المجموعة المفضلة").setItems(Db.FAV_NAME, (d, w) -> {
+        new Dlg(this).setTitle("المجموعة المفضلة").setItems(Db.FAV_NAME, (d, w) -> {
             pushUndo();
             for (byte[] c : s) replaceIn(chs(), c, Db.withFav(c, Db.FAV_VAL[w]));
             refresh();
@@ -3641,7 +3638,7 @@ public class MainActivity extends Activity {
             if (n++ >= 40) { sb.append("...\n"); break; }
             sb.append(Arab.clean(Db.chName(c))).append('\n');
         }
-        new Watermark.Builder(this).setTitle(ttl + ": " + s.size() + " قناة؟").setMessage(sb.toString())
+        new Dlg(this).setTitle(ttl + ": " + s.size() + " قناة؟").setMessage(sb.toString())
             .setPositiveButton("حذف", (d, w) -> {
                 pushUndo();
                 Set<byte[]> rm = Collections.newSetFromMap(new IdentityHashMap<byte[], Boolean>());
@@ -3678,7 +3675,7 @@ public class MainActivity extends Activity {
         for (byte[] c : db.tv) if (Db.chFav(c) != 0) n++;
         for (byte[] c : db.radio) if (Db.chFav(c) != 0) n++;
         if (n == 0) { toast("لا توجد مفضلات"); return; }
-        new Watermark.Builder(this).setTitle("إلغاء كل المفضلات؟").setMessage(n + " قناة لها مجموعة مفضلة")
+        new Dlg(this).setTitle("إلغاء كل المفضلات؟").setMessage(n + " قناة لها مجموعة مفضلة")
             .setPositiveButton("إلغاء الكل", (d, w) -> {
                 pushUndo();
                 for (int i = 0; i < db.tv.size(); i++) if (Db.chFav(db.tv.get(i)) != 0) db.tv.set(i, Db.withFav(db.tv.get(i), 0));
@@ -3735,7 +3732,7 @@ public class MainActivity extends Activity {
         final List<byte[]> s = selected();
         if (s.isEmpty() || mode == 2) { toast("حدّد قنوات أولاً"); return; }
         String[] it = {"خطوة للأعلى", "خطوة للأسفل", "إلى أول القائمة", "إلى آخر القائمة", "إلى رقم محدّد..."};
-        new Watermark.Builder(this).setTitle("تحريك " + s.size() + " قناة").setItems(it, (d, w) -> {
+        new Dlg(this).setTitle("تحريك " + s.size() + " قناة").setItems(it, (d, w) -> {
             if (w == 4) { askPos(); return; }
             pushUndo();
             List<byte[]> l = cur();
@@ -4417,7 +4414,7 @@ public class MainActivity extends Activity {
         sb.setOnClickListener(v -> {
             String[] names = new String[db.sats.size()];
             for (int i = 0; i < names.length; i++) names[i] = Arab.clean(db.satName(i)) + "  " + Tp.posString(db.sats.get(i));
-            new Watermark.Builder(this).setTitle("اختر القمر").setItems(names, (d, w) -> { sat[0] = w; up[0].run(); }).show();
+            new Dlg(this).setTitle("اختر القمر").setItems(names, (d, w) -> { sat[0] = w; up[0].run(); }).show();
         });
         up[0].run();
         sheet(t == null ? "إضافة تردد" : "تعديل بيانات التردد", "تأكد من القيم قبل الحفظ", b, false, "حفظ التعديلات", () -> {
@@ -4452,7 +4449,7 @@ public class MainActivity extends Activity {
         for (byte[] t : ts) { int i = indexOf(db.tps, t); if (i >= 0) rm.add(i); }
         int nc = 0;
         for (int i : rm) nc += chCountForTp(i);
-        new Watermark.Builder(this).setTitle("حذف " + rm.size() + " تردد؟")
+        new Dlg(this).setTitle("حذف " + rm.size() + " تردد؟")
             .setMessage(nc > 0 ? "سيتم حذف " + nc + " قناة عليها أيضاً." : "لا توجد قنوات عليها.")
             .setPositiveButton("حذف", (d, w) -> {
                 pushUndo();
@@ -4494,7 +4491,6 @@ public class MainActivity extends Activity {
         pd.setMessage("جاري البحث عن الترددات (يحتاج إنترنت)...");
         pd.setCancelable(false);
         pd.show();
-        Watermark.addToDialog(pd);
         Thread st = new Thread(() -> {
             final List<Object[]> found = new ArrayList<>();
             String err = null;
@@ -4547,7 +4543,7 @@ public class MainActivity extends Activity {
             Tp t = (Tp) found.get(i)[1];
             items[i] = Arab.clean(db.satName(si)) + "  " + t.text() + "\nمن جدول عام للموقع " + Tp.posString(db.sats.get(si)) + (t.src.isEmpty() ? "" : " (" + t.src + ")") + (t.names.isEmpty() ? "" : "\n" + t.names);
         }
-        new Watermark.Builder(this).setTitle(found.size() + " تردد جديد حسب موقع القمر فقط (اسم القمر في ملفك لا يتغير). اختر ما تريد")
+        new Dlg(this).setTitle(found.size() + " تردد جديد حسب موقع القمر فقط (اسم القمر في ملفك لا يتغير). اختر ما تريد")
             .setMultiChoiceItems(items, chk, (d, w, c) -> chk[w] = c)
             .setPositiveButton("إضافة المحدد", (d, w) -> addFound(found, chk, false))
             .setNeutralButton("إضافة الكل", (d, w) -> addFound(found, chk, true))
@@ -4563,7 +4559,7 @@ public class MainActivity extends Activity {
             n++;
         }
         if (n == 0) { undo.remove(undo.size() - 1); toast("لم تختر شيئاً"); return; }
-        new Watermark.Builder(this).setTitle("تمت إضافة " + n + " تردد")
+        new Dlg(this).setTitle("تمت إضافة " + n + " تردد")
             .setMessage("القنوات الجديدة لا تظهر حتى تفعل مسح (Scan) على الريسيفر لهذه الترددات، لأن معرّفات الصوت والفيديو (PID) تأتي من المسح وليس من القوائم.\n\nاحفظ الملف ثم حمّله على الريسيفر.")
             .setPositiveButton("حسناً", null).show();
         refresh();
@@ -4592,7 +4588,7 @@ public class MainActivity extends Activity {
         if (tps.isEmpty()) { toast("لم أجد ترددات بالصيغة المطلوبة"); return; }
         final String[] names = new String[db.sats.size()];
         for (int i = 0; i < names.length; i++) names[i] = Arab.clean(db.satName(i)) + "  " + Tp.posString(db.sats.get(i));
-        new Watermark.Builder(this).setTitle(tps.size() + " تردد: لأي قمر؟").setItems(names, (d, w) -> {
+        new Dlg(this).setTitle(tps.size() + " تردد: لأي قمر؟").setItems(names, (d, w) -> {
             List<Object[]> f = new ArrayList<>();
             for (Tp t : tps) if (!Tp.exists(db, w, t)) f.add(new Object[]{w, t});
             if (f.isEmpty()) { toast("كلها موجودة أصلاً"); return; }
@@ -4684,7 +4680,7 @@ public class MainActivity extends Activity {
     }
 
     void whatsappChoices() {
-        new Watermark.Builder(this).setTitle("اختر واتساب")
+        new Dlg(this).setTitle("اختر واتساب")
             .setItems(new String[]{"واتساب", "واتساب بزنس"}, (dialog, which) ->
                 openWhatsApp(which == 0 ? "com.whatsapp" : "com.whatsapp.w4b"))
             .show();
@@ -4716,7 +4712,7 @@ public class MainActivity extends Activity {
         bx.addView(creditRow(), cp);
         ScrollView asv = new ScrollView(this);
         asv.addView(bx);
-        new Watermark.Builder(this).setTitle("عن البرنامج").setView(asv).setPositiveButton("حسناً", null).show();
+        new Dlg(this).setTitle("عن البرنامج").setView(asv).setPositiveButton("حسناً", null).show();
     }
 
     void leaveMainScreen() {
@@ -4724,7 +4720,7 @@ public class MainActivity extends Activity {
         if (db != null) {
             Runnable leave = () -> { db = null; dirty = false; chipset = TYPES[0]; showHome(); };
             if (dirty) {
-                new Watermark.Builder(this).setTitle("تعديلات غير محفوظة").setMessage("الرجوع للبداية بدون حفظ؟")
+                new Dlg(this).setTitle("تعديلات غير محفوظة").setMessage("الرجوع للبداية بدون حفظ؟")
                     .setPositiveButton("رجوع", (d, w) -> leave.run())
                     .setNegativeButton("بقاء", null).show();
             } else leave.run();
@@ -4922,7 +4918,7 @@ public class MainActivity extends Activity {
     void saveFirmware(java.io.File f, String name) {
         if (tryDirectSave(f, name)) return;
         pendingFwFile = f.getAbsolutePath();
-        new Watermark.Builder(this).setTitle("حفظ تلقائي في مجلد خاص")
+        new Dlg(this).setTitle("حفظ تلقائي في مجلد خاص")
             .setMessage("عشان يتحفظ الملف تلقائياً في مجلد SunplusEditor في الذاكرة الداخلية، فعّل «السماح بإدارة كل الملفات» من الشاشة اللي هتفتح (خطوة واحدة بس)، وبعدها كل ملف هيتحفظ لوحده. لو مش عايز، ممكن تختار المكان يدوياً.")
             .setPositiveButton("افتح الإعدادات", (d, w) -> askStorageAccess())
             .setNegativeButton("اختيار يدوي", (d, w) -> saveFirmwareManual(f, name))
@@ -5192,7 +5188,7 @@ public class MainActivity extends Activity {
             final boolean needsConfirm = !tagLabel.isEmpty() || "unverified".equals(f.optString("tag"));
             btn.setOnClickListener(v -> {
                 if (!needsConfirm) { downloadReceiverFile(rid, f, btn); return; }
-                new Watermark.Builder(this).setTitle(tagLabel.isEmpty() ? "قبل التنزيل" : tagLabel)
+                new Dlg(this).setTitle(tagLabel.isEmpty() ? "قبل التنزيل" : tagLabel)
                     .setMessage("خُد نسخة احتياطية من ملف الريسيفر الأصلي الأول. الملف ده مضمون من صاحب الموقع، لكن التطبيق مافحصهوش." + ("flash".equals(f.optString("tag")) ? "\n\nده صورة فلاش كاملة، مش قنوات بس." : "") + ("chip".equals(f.optString("tag")) ? "\n\nتأكد إن نوع الشريحة يطابق ريسيفرك." : ""))
                     .setPositiveButton("نزّل", (d, w) -> downloadReceiverFile(rid, f, btn))
                     .setNegativeButton("إلغاء", null).show();
