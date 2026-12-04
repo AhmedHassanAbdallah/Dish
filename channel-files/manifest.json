@@ -1,0 +1,1205 @@
+{
+  "banned_devices": [
+    "VSKUYWJF",
+    "VSKU-YWJF"
+  ],
+  "base": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/",
+  "files": [
+    {
+      "asset": "starters/chmax_alfa_ar_christian.chl",
+      "name": "chmax_alfa_ar_christian.chl",
+      "size": 2468478,
+      "sha256": "490ad71d5fafc750c4f929fc4f8b9a4fa0e27fc4bfc6231302181619e9866c0e"
+    },
+    {
+      "asset": "starters/chmax_alfa_ar_islamic.chl",
+      "name": "chmax_alfa_ar_islamic.chl",
+      "size": 2475918,
+      "sha256": "22de452b08a95ec5270bceaf67d018a2d58bdc5a4981bdd320bd57f0e15a71c7"
+    },
+    {
+      "asset": "starters/chmax_alfa_en_christian.chl",
+      "name": "chmax_alfa_en_christian.chl",
+      "size": 2420448,
+      "sha256": "510dad8c9f0cb833647ff03a6d50f8977797a8cedce05a6bacc5373907dd99b0"
+    },
+    {
+      "asset": "starters/chmax_alfa_en_islamic.chl",
+      "name": "chmax_alfa_en_islamic.chl",
+      "size": 2426800,
+      "sha256": "46826a361bc6812e46c6f7f544d3b983ddb1c5e10ba8f7d1d9f0f5236d776013"
+    },
+    {
+      "asset": "starters/christian_moving.bin",
+      "name": "christian_moving.bin",
+      "size": 289628,
+      "sha256": "b15ae410ff94394e4101d95832e3eddab032737a74cddb0301ca4d07fe4d24e4",
+      "date": "2026-12-02"
+    },
+    {
+      "asset": "starters/christian_nile.bin",
+      "name": "christian_nile.bin",
+      "size": 99848,
+      "sha256": "d3cc98cb1d9cc26732a849a0bf15b3d0496e27fe12954d87bf1be8cdfa39d4be",
+      "date": "2026-12-02"
+    },
+    {
+      "asset": "starters/lm_go_new_christian.bin",
+      "name": "lm_go_new_christian.bin",
+      "size": 93548,
+      "sha256": "77cac8ba80c4b575d8883d1c28262934dc6b65c116a4e655c21ddc65feb27c9d"
+    },
+    {
+      "asset": "starters/lm_go_new_islamic.bin",
+      "name": "lm_go_new_islamic.bin",
+      "size": 90644,
+      "sha256": "71c93612847af6c6218ad48f7bc75a286272d5584124b12fd1f42862df5a63f1"
+    },
+    {
+      "asset": "starters/mf_021.bin",
+      "name": "mf_021.bin",
+      "size": 83556,
+      "sha256": "d79f0e6f1e59328ed53236cbfa736e7a799f690e6bc0b4c221509b0e5957bbed"
+    },
+    {
+      "asset": "starters/mf_022.bin",
+      "name": "mf_022.bin",
+      "size": 83268,
+      "sha256": "132ca910f0136296f46e793b5cfd3e146ee6543f3000e5cfeac0de24d9536cb6"
+    },
+    {
+      "asset": "starters/mf_024.bin",
+      "name": "mf_024.bin",
+      "size": 119324,
+      "sha256": "6da4712333ef600289f8fe4a47ffa44db5aba6904914fadd6905d4494b8ecd8b"
+    },
+    {
+      "asset": "starters/mf_025.bin",
+      "name": "mf_025.bin",
+      "size": 116192,
+      "sha256": "f09423562fd2814b0da774f07b20cbaaafcfb3681e1a1c7432545037b7c4e573"
+    },
+    {
+      "asset": "starters/mf_028.bin",
+      "name": "mf_028.bin",
+      "size": 119324,
+      "sha256": "6da4712333ef600289f8fe4a47ffa44db5aba6904914fadd6905d4494b8ecd8b"
+    },
+    {
+      "asset": "starters/mf_029.bin",
+      "name": "mf_029.bin",
+      "size": 116192,
+      "sha256": "f09423562fd2814b0da774f07b20cbaaafcfb3681e1a1c7432545037b7c4e573"
+    },
+    {
+      "asset": "starters/mf_030.bin",
+      "name": "mf_030.bin",
+      "size": 493692,
+      "sha256": "6feb53361a9c58785d08164f64ff9f51b136fecee21b4599e0c33378bf1bcfaa"
+    },
+    {
+      "asset": "starters/mf_031.bin",
+      "name": "mf_031.bin",
+      "size": 493648,
+      "sha256": "965900042f3e402a5107f58efd1b7ee1e9473d1b075a2e56745b61c5c5ed97cc"
+    },
+    {
+      "asset": "starters/mf_032.bin",
+      "name": "mf_032.bin",
+      "size": 105660,
+      "sha256": "f4ab4154ea44c6913e2c0568d979745d09d069abc78c46145ecd88bc07ce63c9"
+    },
+    {
+      "asset": "starters/mf_033.bin",
+      "name": "mf_033.bin",
+      "size": 105284,
+      "sha256": "f700884fc147d93cb3b4758f45271116cd82488ee997fabe156c4f30423587f3"
+    },
+    {
+      "asset": "starters/mf_034.bin",
+      "name": "mf_034.bin",
+      "size": 368272,
+      "sha256": "499ae95bd744230a1c1924c01575a4d31cee397fee6748f674fe707111556dfb"
+    },
+    {
+      "asset": "starters/mf_035.bin",
+      "name": "mf_035.bin",
+      "size": 383864,
+      "sha256": "3213100923ac86bc5e653601179da09487afe1649ef2c3bddde122343f376a62"
+    },
+    {
+      "asset": "starters/mf_036.bin",
+      "name": "mf_036.bin",
+      "size": 104856,
+      "sha256": "defe29c9ef68f8dfc1620ca571a08c45bc023280cff068b91e40c9169052d8f0"
+    },
+    {
+      "asset": "starters/mf_037.bin",
+      "name": "mf_037.bin",
+      "size": 100500,
+      "sha256": "8e40f31683596ec04e1f9636437682c698fbee1f88a9016ce7cf836d8f5c0d23"
+    },
+    {
+      "asset": "starters/mf_038.bin",
+      "name": "mf_038.bin",
+      "size": 370828,
+      "sha256": "1d5405881025784aceec9513af6168003f1c21ac169d05b92e6d4edf3d71c020"
+    },
+    {
+      "asset": "starters/mf_039.bin",
+      "name": "mf_039.bin",
+      "size": 386536,
+      "sha256": "bd2dc16ebdd79c0cde6311a3b46f3196640fb5f586a4eea718e7f464a711b88e"
+    },
+    {
+      "asset": "starters/mf_040.bin",
+      "name": "mf_040.bin",
+      "size": 103144,
+      "sha256": "90a3e4aa13635cf35cdc477103dac1c213da03c85c7ef1f4d0f89d1b402cde83"
+    },
+    {
+      "asset": "starters/mf_041.bin",
+      "name": "mf_041.bin",
+      "size": 107620,
+      "sha256": "f3937dc3de41d8f55026a4af5f223eb78e480c0198129618eebeb27e02582c0d"
+    },
+    {
+      "asset": "starters/mf_042.bin",
+      "name": "mf_042.bin",
+      "size": 386864,
+      "sha256": "8ad366ab992a404a8e9acf9eaa4dce808374d20d6a995ed3992997282a2cdd55"
+    },
+    {
+      "asset": "starters/mf_043.bin",
+      "name": "mf_043.bin",
+      "size": 389532,
+      "sha256": "52e3b893cbcc6fde71367f09f2b9e8b4b2da6c4b1e26d9080cf4c750e33d5321"
+    },
+    {
+      "asset": "starters/mf_044.bin",
+      "name": "mf_044.bin",
+      "size": 105432,
+      "sha256": "5f2d9129253e2443378a6d1a391948d72b6f72c4e6703fbf09e53ea1c619515b"
+    },
+    {
+      "asset": "starters/mf_045.bin",
+      "name": "mf_045.bin",
+      "size": 108192,
+      "sha256": "42143ba2c0e723d151b47119d9178779d86217a7d0a7c0fb572b0ffdf0e9b418"
+    },
+    {
+      "asset": "starters/mf_046.bin",
+      "name": "mf_046.bin",
+      "size": 399456,
+      "sha256": "3b211048d02bd37a13acd0827179e38dee2916608bb8c56800901b626180fa57"
+    },
+    {
+      "asset": "starters/mf_047.bin",
+      "name": "mf_047.bin",
+      "size": 402244,
+      "sha256": "331cf1185a27ed5f126108e2a37f83e0553da9c0496d874460e200837b52d779"
+    },
+    {
+      "asset": "starters/mf_048.bin",
+      "name": "mf_048.bin",
+      "size": 109212,
+      "sha256": "ee3e51331dc45d6acd315b026ac73cd84c0d236d69acf1aeaf8768191154fd18"
+    },
+    {
+      "asset": "starters/mf_049.bin",
+      "name": "mf_049.bin",
+      "size": 112096,
+      "sha256": "75bbca12f2f7c4d0b87a037132695110328c380680ad09114906b4a7cccdfb6d"
+    },
+    {
+      "asset": "starters/mf_054.bin",
+      "name": "mf_054.bin",
+      "size": 461864,
+      "sha256": "eff84116d63fa40a4cbca76fcaf1a1cc43050ceeadac29ab6cc5addba5d35cc1"
+    },
+    {
+      "asset": "starters/mf_055.bin",
+      "name": "mf_055.bin",
+      "size": 464976,
+      "sha256": "24baa29d19019542c3b2a038001a728d8f113e8331f70508751df727bd3453c5"
+    },
+    {
+      "asset": "starters/mf_056.bin",
+      "name": "mf_056.bin",
+      "size": 125924,
+      "sha256": "1c933b5d8650b44af3fb7a4da26b6005ed33af43a035985850a30175f987117f"
+    },
+    {
+      "asset": "starters/mf_057.bin",
+      "name": "mf_057.bin",
+      "size": 129144,
+      "sha256": "680f72d48bfaf7762c822edab2885f4ce0ba5f17806f857ed242c8e1e6bf7cd2"
+    },
+    {
+      "asset": "starters/mf_058.bin",
+      "name": "mf_058.bin",
+      "size": 442760,
+      "sha256": "0a44cb9015f9241bc7753f3f542c195e1b89ee32462c0d832bea9ef3b33b9627"
+    },
+    {
+      "asset": "starters/mf_059.bin",
+      "name": "mf_059.bin",
+      "size": 441584,
+      "sha256": "afe2ba92e72abd266ead1e9de5234e08e9e4dcf8d624a4fe343fee32e082d4ef"
+    },
+    {
+      "asset": "starters/mf_060.bin",
+      "name": "mf_060.bin",
+      "size": 93820,
+      "sha256": "4afd299a81f1e01e923b7b021722a9bf80e4fa745e33f776e11cf1f5936f2068"
+    },
+    {
+      "asset": "starters/mf_061.bin",
+      "name": "mf_061.bin",
+      "size": 93596,
+      "sha256": "b9b37cf292193e9330025fee3447644cd2a1db1ee6fdeb41b7c36dd45efe28ce"
+    },
+    {
+      "asset": "starters/mf_062.bin",
+      "name": "mf_062.bin",
+      "size": 402456,
+      "sha256": "09845b0c35b506930abcee12d2494482138f486b20f10bd7e644a45552a13165"
+    },
+    {
+      "asset": "starters/mf_063.bin",
+      "name": "mf_063.bin",
+      "size": 405240,
+      "sha256": "95ba06beed1945de8814e353867f7bf74d5a975edf1932c833033e1add8bb933"
+    },
+    {
+      "asset": "starters/mf_064.bin",
+      "name": "mf_064.bin",
+      "size": 109788,
+      "sha256": "4d911e5e65d8eadb94c906118c1e725c6b099d0f3e7677d15ab2ddc445299f37"
+    },
+    {
+      "asset": "starters/mf_065.bin",
+      "name": "mf_065.bin",
+      "size": 112668,
+      "sha256": "3fefcbbfa0655a2da24619e12fd3ec20f2e6a8ddc64d919ba9c063192e0f42f6"
+    },
+    {
+      "asset": "starters/mf_066.bin",
+      "name": "mf_066.bin",
+      "size": 418048,
+      "sha256": "ac75b1d37383a27af7b8777c04e9de5d924bb33aa3dea3b2c03aac3e1127e140"
+    },
+    {
+      "asset": "starters/mf_067.bin",
+      "name": "mf_067.bin",
+      "size": 420948,
+      "sha256": "ba2a36301fae1c8fb8e1eb4522782e91c9dc7662667ea2ddd16d31fb3300874a"
+    },
+    {
+      "asset": "starters/mf_068.bin",
+      "name": "mf_068.bin",
+      "size": 114144,
+      "sha256": "19503ad06151921826cce802ce617ae0e0a2f3cc6e95a4dad65012109ba875af"
+    },
+    {
+      "asset": "starters/mf_069.bin",
+      "name": "mf_069.bin",
+      "size": 117144,
+      "sha256": "a92b28e556a4ec1259ca8c6ad0d7e35c2c8feb17b5a4e9f21b13e4382f7827b0"
+    },
+    {
+      "asset": "starters/mf_070.bin",
+      "name": "mf_070.bin",
+      "size": 433640,
+      "sha256": "884b31d2bb90b7aa0467f592ea956479309aa9a1f36531a0f8d4c8499f0b44a4"
+    },
+    {
+      "asset": "starters/mf_071.bin",
+      "name": "mf_071.bin",
+      "size": 436656,
+      "sha256": "9bb62dccf445cf5ae8607c85b6891fc41bcbe3eae86820a95cecd4ebdb6a21ff"
+    },
+    {
+      "asset": "starters/mf_072.bin",
+      "name": "mf_072.bin",
+      "size": 118500,
+      "sha256": "f83c383a4652a60c70969e0538507fa8491522c5d9fe52285325f5b66f81250c"
+    },
+    {
+      "asset": "starters/mf_073.bin",
+      "name": "mf_073.bin",
+      "size": 121620,
+      "sha256": "6b769deaee39006484ce0639684771903a2a644f6b2611966ce27d5ba4f7d2bf"
+    },
+    {
+      "asset": "starters/mf_074.bin",
+      "name": "mf_074.bin",
+      "size": 642624,
+      "sha256": "d8b000d53ad474a7ceecad90f674b9bf1830a8739bb98d531a5344b52bd2e51d"
+    },
+    {
+      "asset": "starters/mf_075.bin",
+      "name": "mf_075.bin",
+      "size": 619992,
+      "sha256": "1c58223af3edaff834295a6daadf6154d8324a16e6518d11f93f235ff9e49bdc"
+    },
+    {
+      "asset": "starters/mf_076.bin",
+      "name": "mf_076.bin",
+      "size": 112788,
+      "sha256": "95dbf91937f193fea8e3907d953ed8584b11eb49674a1ea1c918f929505653ae"
+    },
+    {
+      "asset": "starters/mf_077.bin",
+      "name": "mf_077.bin",
+      "size": 112380,
+      "sha256": "ad3e7a4c73517c1be2a4362596fc87cdaf82e687d9726153207fde43669c739f"
+    },
+    {
+      "asset": "starters/mf_078.bin",
+      "name": "mf_078.bin",
+      "size": 98196,
+      "sha256": "550b159290c5d2d5e162c5dab85d6d2fd6f052396a261032049d66631759dd6c"
+    },
+    {
+      "asset": "starters/mf_079.bin",
+      "name": "mf_079.bin",
+      "size": 100856,
+      "sha256": "ef9886b142d894e20ac5149d54a89e6872610088059428315695f8b76822e6d2"
+    },
+    {
+      "asset": "starters/mf_084.bin",
+      "name": "mf_084.bin",
+      "size": 100496,
+      "sha256": "cf863a07f5d0aa05a9a5bc7c0f22575d44fc5e369f884eb35e290194699e8e80"
+    },
+    {
+      "asset": "starters/mf_085.bin",
+      "name": "mf_085.bin",
+      "size": 103136,
+      "sha256": "d3a313f392f919ada6a1216e226cf0ff0e44cf58f3ad665edf98f81f8a7a33fc"
+    },
+    {
+      "asset": "starters/mf_090.bin",
+      "name": "mf_090.bin",
+      "size": 524616,
+      "sha256": "c42ee25fbe595c3d91b989a1f924d5ebeddb9bc4264b53d7eba98ef0a0ad8b2f"
+    },
+    {
+      "asset": "starters/mf_091.bin",
+      "name": "mf_091.bin",
+      "size": 524172,
+      "sha256": "05d72cd2d489b3c18d164ba56d9e55ad08414596c20a27883fdf69aae6ea3e6f"
+    },
+    {
+      "asset": "starters/mf_092.bin",
+      "name": "mf_092.bin",
+      "size": 107700,
+      "sha256": "7b186d7d8fe9fd425f70d0c26acfa76ce465ca3863606c64a2535140d9bdcba5"
+    },
+    {
+      "asset": "starters/mf_093.bin",
+      "name": "mf_093.bin",
+      "size": 107108,
+      "sha256": "4c8a2fd5b55374f0e841df2f017dda7c9af71633f09e9d08e8bd5fce544903d9"
+    },
+    {
+      "asset": "starters/mf_094.bin",
+      "name": "mf_094.bin",
+      "size": 88812,
+      "sha256": "ab2e3f25f53bf8345f44841bb0881c70796cfd0ff909ab61bd3a2d75e6fcdd24"
+    },
+    {
+      "asset": "starters/mf_095.bin",
+      "name": "mf_095.bin",
+      "size": 90540,
+      "sha256": "8b2226e5dbf079d70c8b4ec8c30f9add2b70a6623bddb8b4f539f05971b0427d"
+    },
+    {
+      "asset": "starters/mf_096.bin",
+      "name": "mf_096.bin",
+      "size": 501200,
+      "sha256": "ab5812708845a34f66fe9430e1dae78545cd17ac08409ff48757429d8e658614",
+      "date": "2026-12-02"
+    },
+    {
+      "asset": "starters/mf_097.bin",
+      "name": "mf_097.bin",
+      "size": 479424,
+      "sha256": "9b4605e4b8bb4f9a354c4d4ce23af274ade98e75597612f206bbfd3c248c83f1",
+      "date": "2026-12-02"
+    },
+    {
+      "asset": "starters/mf_098.bin",
+      "name": "mf_098.bin",
+      "size": 88080,
+      "sha256": "4ba9bd61e8ffb0dba98c79969577d792dccaee43aa4647d03d0789e0e8312069",
+      "date": "2026-12-02"
+    },
+    {
+      "asset": "starters/mf_099.bin",
+      "name": "mf_099.bin",
+      "size": 84216,
+      "sha256": "24389b79e46404254aab82733662db37d6771ed2b8ac5184682384be7ef3ab7c",
+      "date": "2026-12-02"
+    },
+    {
+      "asset": "starters/daki_ar_christian.bin",
+      "name": "daki_ar_christian.bin",
+      "size": 157408,
+      "sha256": "845e9d7aba709629e4cf633b61f5c98c2541cb9f14f59711e8498b46e0aaf122"
+    },
+    {
+      "asset": "starters/daki_ar_islamic.bin",
+      "name": "daki_ar_islamic.bin",
+      "size": 145448,
+      "sha256": "f80ca1723c221a258639b6fa6936c4976a28aefda4064d13f054080ca1425060"
+    },
+    {
+      "asset": "starters/daki_en_christian.bin",
+      "name": "daki_en_christian.bin",
+      "size": 162948,
+      "sha256": "0f586f8a35a814cf625e704cff2613285a207d98a8923a9ca5febcbecad22429"
+    },
+    {
+      "asset": "starters/daki_en_islamic.bin",
+      "name": "daki_en_islamic.bin",
+      "size": 164380,
+      "sha256": "5de27d261d5afd01fe8527ac4c5be90ce67cfa49c9cfccb6987668d917917aa0"
+    },
+    {
+      "asset": "starters/hsp_v1_ar_christian.bin",
+      "name": "hsp_v1_ar_christian.bin",
+      "size": 147144,
+      "sha256": "f0cd389849285e627940c68aa6fb64800569acd476bddb50cd227c222425e2b8"
+    },
+    {
+      "asset": "starters/hsp_v1_ar_islamic.bin",
+      "name": "hsp_v1_ar_islamic.bin",
+      "size": 135704,
+      "sha256": "dc3aec24a6867082ca3296da891479a1ff49441ef51727fed27ee0ce47c0d933"
+    },
+    {
+      "asset": "starters/hsp_v1_en_christian.bin",
+      "name": "hsp_v1_en_christian.bin",
+      "size": 152448,
+      "sha256": "d88857d88c15d68edce66c49c304e29c36df5033227c3f0a6ad3aa7cb45b298e"
+    },
+    {
+      "asset": "starters/hsp_v1_en_islamic.bin",
+      "name": "hsp_v1_en_islamic.bin",
+      "size": 153808,
+      "sha256": "c1fea103ed18a9e23eafeebb7ced76f1a678b34c59abb19abc561a2aa42584db"
+    },
+    {
+      "asset": "starters/hsp_v2_ar_christian.bin",
+      "name": "hsp_v2_ar_christian.bin",
+      "size": 151664,
+      "sha256": "29cbb678679e3d3c21a799f30b10214f94a36aeff26b5a31f0569b3b13d4a443"
+    },
+    {
+      "asset": "starters/hsp_v2_ar_islamic.bin",
+      "name": "hsp_v2_ar_islamic.bin",
+      "size": 139704,
+      "sha256": "0b3e80b8acddf4969d7d49f1f58ad78f1fd232f0d7c11006aa99f60f962b601b"
+    },
+    {
+      "asset": "starters/hsp_v2_en_christian.bin",
+      "name": "hsp_v2_en_christian.bin",
+      "size": 157212,
+      "sha256": "276b8bb2bc29de92c46999f79c81c18d7372675718c18cb726fd8ee41eeae3f8"
+    },
+    {
+      "asset": "starters/hsp_v2_en_islamic.bin",
+      "name": "hsp_v2_en_islamic.bin",
+      "size": 158628,
+      "sha256": "75a3cbcb7c889f0e42f79daa3a596c02cc6a7e4a89e7f1a1eece24ef16818b82"
+    },
+    {
+      "asset": "starters/twin_0.db",
+      "name": "twin_0.db",
+      "size": 421888,
+      "sha256": "a61cb5cc48d47aac0a1f79dc4b1cfb455a1f095d76ec2281a20f655c364e2c41"
+    },
+    {
+      "asset": "starters/twin_1.db",
+      "name": "twin_1.db",
+      "size": 385024,
+      "sha256": "e4258e02fec64fe5605c8b8d75fd5d3d6a2900e379bc0b428e33b5224ed19bf3"
+    },
+    {
+      "asset": "starters/twin_2.db",
+      "name": "twin_2.db",
+      "size": 1728512,
+      "sha256": "05865ba80de47d59733ecca2d8fc53fd403fc23a04d9d7de31e37ac0a6c4580f"
+    },
+    {
+      "asset": "starters/twin_3.db",
+      "name": "twin_3.db",
+      "size": 1474560,
+      "sha256": "35aa18327710bdf8d53d9e10c5716d122acc82f519c021d0dfd12b0112ebbd6a"
+    },
+    {
+      "asset": "starters/twin_4.db",
+      "name": "twin_4.db",
+      "size": 425984,
+      "sha256": "5acb3f2c0402efb9061509e0f72706a2b1f04f28e7b134c072172c9b81381a66"
+    },
+    {
+      "asset": "starters/twin_5.db",
+      "name": "twin_5.db",
+      "size": 1900544,
+      "sha256": "06bbfb3db4f81da81108e637fbde225b9a506e07990379119ae147e7158a4e56"
+    },
+    {
+      "asset": "starters/twin_6.db",
+      "name": "twin_6.db",
+      "size": 458752,
+      "sha256": "9e4f0d129fc7b368e37088cdc73ed975ef0722ba7370c48ef28f6ab143e28b8a"
+    },
+    {
+      "asset": "starters/twin_7.db",
+      "name": "twin_7.db",
+      "size": 1654784,
+      "sha256": "2216399fc51960a5964f822ddc282d37ad883fa6db5434efdde57cb693948fbd"
+    },
+    {
+      "asset": "starters/user_dk_v2_102956.bin",
+      "name": "user_dk_v2_102956.bin",
+      "size": 102956,
+      "sha256": "1fc86102f63785263f6d89babf8be69d1c7780296ef9399e6c62bb877da6ba3d"
+    },
+    {
+      "asset": "starters/user_dk_v2_106256.bin",
+      "name": "user_dk_v2_106256.bin",
+      "size": 106256,
+      "sha256": "f128327947f9e57101a21aa53519ef8860823a08d04e571ecc4e625f87b9769e"
+    },
+    {
+      "asset": "starters/user_pub_v2.bin",
+      "name": "user_pub_v2.bin",
+      "size": 89300,
+      "sha256": "494801e032ec674fa5ed86a68b7d7e8051cdea8cab6210829b2345f4174f7237"
+    },
+    {
+      "asset": "starters/user_pub_v2_92204.bin",
+      "name": "user_pub_v2_92204.bin",
+      "size": 92204,
+      "sha256": "22459a0521af53d511c35734156259d8ba38ce8408e592233b7b2fdf2d6373fd"
+    },
+    {
+      "asset": "starters/user_x5_pub_evb_v1_christian.bin",
+      "name": "user_x5_pub_evb_v1_christian.bin",
+      "size": 93536,
+      "sha256": "fe92e3856cc8161cd58ff366f3e68ed9e7ce10e3ded47a20f55e09b5be9bcced"
+    },
+    {
+      "asset": "starters/user_x5_pub_evb_v1_islamic.bin",
+      "name": "user_x5_pub_evb_v1_islamic.bin",
+      "size": 90632,
+      "sha256": "b34631c6f3e29df8e2e6de3106870bcd643297b2fd508c88861c47770d195982"
+    },
+    {
+      "asset": "smarttv/lg_1485.TLL",
+      "name": "lg_1485.TLL",
+      "size": 986644,
+      "sha256": "4141096a75fe980ce6b8fdba1360fe6b7f03852dd68579edad2d6cc94c0d866b"
+    },
+    {
+      "asset": "smarttv/lg_1486.TLL",
+      "name": "lg_1486.TLL",
+      "size": 986644,
+      "sha256": "445e38de01537ac09bf53a3ab62e1a3cbc021e2730fafc1034c99ad1e7339c05"
+    },
+    {
+      "asset": "smarttv/lg_1487.TLL",
+      "name": "lg_1487.TLL",
+      "size": 2256723,
+      "sha256": "87bb83a0fa03c09b2c8a629b784d163366ea94210f9bf9f7b9d8a12df5cc2221"
+    },
+    {
+      "asset": "smarttv/lg_1488.TLL",
+      "name": "lg_1488.TLL",
+      "size": 2256723,
+      "sha256": "f343b0c361721711544c6dcdcf255998905347d7b5730f2ca64cd6531017bb77"
+    },
+    {
+      "asset": "smarttv/lg_1489.TLL",
+      "name": "lg_1489.TLL",
+      "size": 2064716,
+      "sha256": "e14e61f2f0a1b8e02317e2c69efbf542ec4706d607b9968a4cbfcc0fb79d0f03"
+    },
+    {
+      "asset": "smarttv/lg_1490.TLL",
+      "name": "lg_1490.TLL",
+      "size": 2064290,
+      "sha256": "fcd1aaefd60adb9b978050cc5b74f5fdf6f69e1c89836bbc61fef46785976d5a"
+    },
+    {
+      "asset": "smarttv/lg_1491.TLL",
+      "name": "lg_1491.TLL",
+      "size": 2347938,
+      "sha256": "4b2d3cb1129ec8321958086f45bd6715ab54d2a9d1dc9ccf13923ff233b96c09"
+    },
+    {
+      "asset": "smarttv/lg_1492.TLL",
+      "name": "lg_1492.TLL",
+      "size": 2347941,
+      "sha256": "923274b811c5e867dda0f7a890ba2ba98f0a4b00c227d7fb80444148925aff4e"
+    },
+    {
+      "asset": "smarttv/lg_1493.TLL",
+      "name": "lg_1493.TLL",
+      "size": 1927159,
+      "sha256": "12712a116592d3bfdaf19fe88accc5b21c37ed74b2e220ba3a931d436ddc622e"
+    },
+    {
+      "asset": "smarttv/lg_1494.TLL",
+      "name": "lg_1494.TLL",
+      "size": 1927167,
+      "sha256": "36b115670abe876ce56e01762484b61428c4b26502a5b04a343f76462e4a6a16"
+    },
+    {
+      "asset": "smarttv/lg_1495.TLL",
+      "name": "lg_1495.TLL",
+      "size": 2033097,
+      "sha256": "2bd45a4b6bfac26ae94086d411d686993cdb81b958a18fe49442d7da15f3c9b3"
+    },
+    {
+      "asset": "smarttv/lg_1496.TLL",
+      "name": "lg_1496.TLL",
+      "size": 2033097,
+      "sha256": "f65c1e86a6f5ded348d7b531feeb753df7fef6386b40d5b7809b06b6f9c8ed25"
+    },
+    {
+      "asset": "smarttv/lg_1497.TLL",
+      "name": "lg_1497.TLL",
+      "size": 1064434,
+      "sha256": "475803fd844d53eb6c4227310bcda06963e517277f45472110e3accb2276cfa8"
+    },
+    {
+      "asset": "smarttv/lg_1498.TLL",
+      "name": "lg_1498.TLL",
+      "size": 1064433,
+      "sha256": "15c91871fbd6a286e82d04bf788f2103e14a9ff38df28acb84f4c09213e53555"
+    },
+    {
+      "asset": "smarttv/lg_1499.TLL",
+      "name": "lg_1499.TLL",
+      "size": 1161611,
+      "sha256": "9f7e9b7d618b32c013fbf71e6eabe09b3d802bb8f070c0d50c97e1be40794d0b"
+    },
+    {
+      "asset": "smarttv/lg_1500.TLL",
+      "name": "lg_1500.TLL",
+      "size": 1161615,
+      "sha256": "e8cb6017ed000ed01f9a0d91b319d29fa14c416c19ccf50220c166c503394896"
+    },
+    {
+      "asset": "smarttv/samsung_1501.zip",
+      "name": "samsung_1501.zip",
+      "size": 177366,
+      "sha256": "f74a22bd8851830a1f0d257902bb1330e2648e7501277957ecabc60ce1f0c993"
+    },
+    {
+      "asset": "smarttv/samsung_1502.zip",
+      "name": "samsung_1502.zip",
+      "size": 93440,
+      "sha256": "d187ce4c509dc1be3bd6822448095a36acf21a50573d8750e4e1908b6ad9eb15"
+    },
+    {
+      "asset": "smarttv/samsung_1503.zip",
+      "name": "samsung_1503.zip",
+      "size": 116321,
+      "sha256": "bd5fe6542bb290e6621b01e5c1d247e6bba56da069dad35a4b601c56c8aac680"
+    },
+    {
+      "asset": "smarttv/samsung_1504.zip",
+      "name": "samsung_1504.zip",
+      "size": 94614,
+      "sha256": "135c784544c78d5ac218371594ff4b5f42f5303cf04ea5fea8ecdbc567e3a6e2"
+    },
+    {
+      "asset": "smarttv/samsung_1505.zip",
+      "name": "samsung_1505.zip",
+      "size": 187220,
+      "sha256": "338e4820d5c3ffcc6e843ac0efa498a39b47f8bbe6401c9a93b24855be225f88"
+    },
+    {
+      "asset": "smarttv/samsung_1506.zip",
+      "name": "samsung_1506.zip",
+      "size": 97892,
+      "sha256": "c7fd3310ac8df66c1d91f7bbd5069e93a04fa2b1b949cfbf479ae02c4328a647"
+    },
+    {
+      "asset": "smarttv/samsung_1507.zip",
+      "name": "samsung_1507.zip",
+      "size": 173715,
+      "sha256": "53dfe211b69355a3f71854fe6fb62c1da10f51f22932fc192b3e44a680de7886"
+    },
+    {
+      "asset": "smarttv/samsung_1508.zip",
+      "name": "samsung_1508.zip",
+      "size": 149426,
+      "sha256": "3bd15f806d49361609ec191f465352ddf83f5700f24933e6a2201b23ba4b6216"
+    },
+    {
+      "asset": "smarttv/samsung_1509.zip",
+      "name": "samsung_1509.zip",
+      "size": 119873,
+      "sha256": "e242cdc70dc7cfa64d419c7ad77b4e2819d211c9075cf28019097c3b9d9479cf"
+    },
+    {
+      "asset": "smarttv/samsung_1510.zip",
+      "name": "samsung_1510.zip",
+      "size": 155981,
+      "sha256": "9bc73f0041913973d05b777bcf520b01a20112944e6ed676cff51104c7e3eef3"
+    },
+    {
+      "asset": "smarttv/samsung_1511.zip",
+      "name": "samsung_1511.zip",
+      "size": 88014,
+      "sha256": "5c05851f599a4627b6dec4a49420d78a1961f06d1589c69d2f21960e0dab81f9"
+    },
+    {
+      "asset": "smarttv/samsung_1512.zip",
+      "name": "samsung_1512.zip",
+      "size": 106411,
+      "sha256": "c55d3e684755f6b3e39483098880bb84ba4e0c83499e072e99839bea2cb13ec4"
+    },
+    {
+      "asset": "smarttv/samsung_1513.zip",
+      "name": "samsung_1513.zip",
+      "size": 94012,
+      "sha256": "0a28f1d1bbbacbb89a1adb03c87afc1ffcc62b1c0722a4dfdfcc89bd303d5701"
+    },
+    {
+      "asset": "smarttv/samsung_1514.zip",
+      "name": "samsung_1514.zip",
+      "size": 118706,
+      "sha256": "93a0eef028b3d072654797203f51b8d74d42b4acee1c66e9cb077984d1d7e164"
+    },
+    {
+      "asset": "smarttv/samsung_1515.zip",
+      "name": "samsung_1515.zip",
+      "size": 136337,
+      "sha256": "01bcdc26adf2331e8f98420456f4bdec9959f733c5f348eeb0aa07af3671a0ee"
+    },
+    {
+      "asset": "smarttv/samsung_1516.zip",
+      "name": "samsung_1516.zip",
+      "size": 116678,
+      "sha256": "2ee64aeab4ccff40e68b16b13657e550d0b440c717f20b38f79e75ff1d51e5ca"
+    },
+    {
+      "asset": "smarttv/samsung_1517.zip",
+      "name": "samsung_1517.zip",
+      "size": 153770,
+      "sha256": "7fab56b04c9395fd78a3a9fafcc2fcc9d31791db7653f973dcf935052ea93bf3"
+    },
+    {
+      "asset": "smarttv/samsung_1518.zip",
+      "name": "samsung_1518.zip",
+      "size": 96808,
+      "sha256": "e4ce675e0472298d8365923c7c60ac3f4597962f3ba806c2f230267f661853a6"
+    },
+    {
+      "asset": "smarttv/samsung_1519.zip",
+      "name": "samsung_1519.zip",
+      "size": 120308,
+      "sha256": "915a63c9dd0ce9b5805e0a8ebee7adbbfe3d6e18962c80b83b071a33a68e6495"
+    },
+    {
+      "asset": "smarttv/samsung_1520.zip",
+      "name": "samsung_1520.zip",
+      "size": 175047,
+      "sha256": "c3614e19e880f9ff30791ba6783afcb3c1ef47fc90f905a1731e5bc881dcca62"
+    },
+    {
+      "asset": "smarttv/samsung_1521.zip",
+      "name": "samsung_1521.zip",
+      "size": 119895,
+      "sha256": "8053865f0a4267b068392e23009f6a8f307efb0d665352d99af8103ab96ee8e4"
+    },
+    {
+      "asset": "smarttv/samsung_1522.zip",
+      "name": "samsung_1522.zip",
+      "size": 144941,
+      "sha256": "b74e765dbc234b5ff6ee7f5dc0b1a69982e90f93646c912aee02e1b3b6e18d0f"
+    },
+    {
+      "asset": "smarttv/samsung_1523.zip",
+      "name": "samsung_1523.zip",
+      "size": 134733,
+      "sha256": "5b6e328b38fe1ba5341df58a2ceb64bfe66d4797971ec158defeaa83246bcc15"
+    },
+    {
+      "asset": "starters/senator_9900max_ar_islamic_20261201.bin",
+      "name": "سيناتور 9900 Max عربي إسلامي",
+      "size": 159968,
+      "sha256": "aba9a44f994aeae6e6ebfde3e15e3b261b817c6007ad28fc02ce525ad985b137",
+      "date": "2026-12-01"
+    },
+    {
+      "asset": "starters/senator_9900max_ar_christian_20261201.bin",
+      "name": "سيناتور 9900 Max عربي مسيحي",
+      "size": 156844,
+      "sha256": "13e1e8b996de18e26da22863b6634911bc383b7500b7b1fff00e29499caadfde",
+      "date": "2026-12-01"
+    },
+    {
+      "asset": "starters/senator_9900max_en_islamic_20261201.bin",
+      "name": "سيناتور 9900 Max إنجليزي إسلامي",
+      "size": 162048,
+      "sha256": "4c998a63628f6f7375ebcd0ca0bde484e6490978c6075debf3fe0446bf7b197a",
+      "date": "2026-12-01"
+    },
+    {
+      "asset": "starters/senator_9900max_en_christian_20261201.bin",
+      "name": "سيناتور 9900 Max إنجليزي مسيحي",
+      "size": 155000,
+      "sha256": "a75fe16b93732ecd5cf583bf434cef46e50fd35d383e8a8948baa7f6c3ddcf63",
+      "date": "2026-12-01"
+    },
+    {
+      "asset": "starters/royal_888_extra_ar_islamic_20260515.bin",
+      "name": "رويال 888 Extra عربي إسلامي",
+      "size": 131024,
+      "sha256": "56519171e59ca259e097b7d6d954ee349ba3dd40ce0dc32e3395de542bdebacd",
+      "date": "2026-05-15"
+    }
+  ],
+  "updated": "2026-12-04",
+  "min_version": 101,
+  "licensing_enabled": true,
+  "trial_days": 15,
+  "apk_version": 101,
+  "apk_url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/v101/SunplusEditor-v101.apk",
+  "apk_sha256": "430a704439c5eb46f022f62bc49ef47da183a6d8c5a8b32f92c4c5963c996e1c",
+  "firmware": [
+    {
+      "group": "معالج 1506tv / 1506 hv",
+      "name": "faergpashe_1506_HV_Local_KU.bin",
+      "size": 3743744,
+      "date": "2026-10-07",
+      "sha256": "d6d44f1327d24f3a3fbee91625bde0ce33a6ddb1fe2a7c2bdcc392e56592747f",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/69_faergpashe_1506_HV_Local_KU.bin"
+    },
+    {
+      "group": "معالج 1506tv / 1506 hv",
+      "name": "faergpashe_1506_TV_Local_KU.bin",
+      "size": 3743744,
+      "date": "2026-10-07",
+      "sha256": "9c06711def8adcda27b87f06e0567c35d32cf687f64f058ebae0e34ff3b6e962",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/70_faergpashe_1506_TV_Local_KU.bin"
+    },
+    {
+      "group": "H8 / H8 MINI XR / H9 MINI XR / H10 MINI XR / H10 New / SALIK H7",
+      "name": "H10_mini_XR_V174_22092026.bin",
+      "size": 6357248,
+      "date": "2026-10-08",
+      "sha256": "cd892a2ce75284f647786fc1bad2ad56bf6bdaa36bd911f881396878482bd5e1",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/134_H10_mini_XR_V174_22092026.bin"
+    },
+    {
+      "group": "H8 / H8 MINI XR / H9 MINI XR / H10 MINI XR / H10 New / SALIK H7",
+      "name": "H10_new_V119_22092026.bin",
+      "size": 6415616,
+      "date": "2026-10-08",
+      "sha256": "3432e7d9d7f547145522324e06aed81f8edee525b8a1a70c54b1e7be5266128a",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/135_H10_new_V119_22092026.bin"
+    },
+    {
+      "group": "H8 / H8 MINI XR / H9 MINI XR / H10 MINI XR / H10 New / SALIK H7",
+      "name": "H8_mini_XR_V200_22092026.bin",
+      "size": 6353152,
+      "date": "2026-10-08",
+      "sha256": "ad9296f15af8f1b49735a9bf6f3dbbaeeb534e2d1248accd0f6ff69af5b348a2",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/136_H8_mini_XR_V200_22092026.bin"
+    },
+    {
+      "group": "H8 / H8 MINI XR / H9 MINI XR / H10 MINI XR / H10 New / SALIK H7",
+      "name": "H9_mini_XR_V195_22092026.bin",
+      "size": 6353152,
+      "date": "2026-10-08",
+      "sha256": "3f2e251f97635d8e82cfeb82211cacdb090eed680329c2a730a030691486ad9f",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/133_H9_mini_XR_V195_22092026.bin"
+    },
+    {
+      "group": "سوفتات LKU",
+      "name": "LKU_Senator_111_max_1506HV_512_8M_SVS10_internal_66683_rls6_20260921_160238.bin",
+      "size": 6758400,
+      "date": "2026-10-15",
+      "sha256": "474fa59cd0aad551ebc0e733aabeba3043b6fb31c07734c674d778d9b02040a5",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/724_LKU_Senator_111_max_1506HV_512_8M_SVS10_internal_66683_rls6_20260921_160238.bin",
+      "sub": "1506HV_8M_WIFI"
+    },
+    {
+      "group": "سوفتات LKU",
+      "name": "1506HV_4M_NO-WIFI_Local_KU.bin",
+      "size": 3743744,
+      "date": "2026-10-15",
+      "sha256": "269913d7589330ccc48a0e84a0992e71a97bd4d84278b5807eabfccc6f93e459",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/725_1506HV_4M_NO-WIFI_Local_KU.bin",
+      "sub": "1506TV-HV_4M/1506HV"
+    },
+    {
+      "group": "سوفتات LKU",
+      "name": "1506TV_4M_NO-WIFI_Local_KU.bin",
+      "size": 3743744,
+      "date": "2026-10-15",
+      "sha256": "6bb337866d59a614d89803c9ca79bd77c1eeeec99d8dbf63012b30a5493a818c",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/726_1506TV_4M_NO-WIFI_Local_KU.bin",
+      "sub": "1506TV-HV_4M/1506TV"
+    },
+    {
+      "group": "سوفتات LKU",
+      "name": "LKU-Senator_999_blutooth_internal_2507L_SenatorLogo_1G_8M_SLS21_66699_rls6_20260922_150147.bin",
+      "size": 7413760,
+      "date": "2026-10-15",
+      "sha256": "1f75532643b09e52c0f603b4ea2651c2af0a720bc54e2e52c6f17ba3aa68ffd9",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/727_LKU-Senator_999_blutooth_internal_2507L_SenatorLogo_1G_8M_SLS21_66699_rls6_20260922_150147.bin",
+      "sub": "2507_8M_WIFI"
+    },
+    {
+      "group": "سوفتات LKU",
+      "name": "LocalKu_SENATOR_9900_GOLD_2517D_2G_16M_LSN1_Internal_66632_rls6_20260920_032225.bin",
+      "size": 9510912,
+      "date": "2026-10-15",
+      "sha256": "d8a7a6adda6a5272ed559a81f9d42e2605582de415f84eccf9f8d44909b192a6",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/728_LocalKu_SENATOR_9900_GOLD_2517D_2G_16M_LSN1_Internal_66632_rls6_20260920_032225.bin",
+      "sub": "2517_16M_WIFI"
+    },
+    {
+      "group": "سوفتات LKU",
+      "name": "LKU-Senator_9900_Magic_2517L_1G_16M_SLS16_LCD_5G_66674_rls6_20260921_070441.bin",
+      "size": 9510912,
+      "date": "2026-10-15",
+      "sha256": "826cc6454d51533389304569213b0ced902abbda0300e8bb7c0ec42923572f87",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/729_LKU-Senator_9900_Magic_2517L_1G_16M_SLS16_LCD_5G_66674_rls6_20260921_070441.bin",
+      "sub": "2517_1G_16M_NO-WIFI"
+    },
+    {
+      "group": "سوفتات LKU",
+      "name": "Goldstar_F12_LKU.bin",
+      "size": 7413760,
+      "date": "2026-10-15",
+      "sha256": "a75e1ec84b45312ec4e494a8458490a2b92771eff16a656c70de972c910dd022",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/445_Goldstar_F12_LKU.bin",
+      "sub": "جولدستار"
+    },
+    {
+      "group": "سوفتات LKU",
+      "name": "Goldstar_F16_LKU.bin",
+      "size": 9510912,
+      "date": "2026-10-15",
+      "sha256": "b97997e30d36c885232f6253ebffefaa23f0d6be5079933abbbac73d61da127a",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/446_Goldstar_F16_LKU.bin",
+      "sub": "جولدستار"
+    },
+    {
+      "group": "سوفتات LKU",
+      "name": "Goldstar_F22_LKU.bin",
+      "size": 9510912,
+      "date": "2026-10-15",
+      "sha256": "d8da7d3b8419f1ac5e466b1f9fc0ce669652106e8407ec9b4be6c363e5d29a4e",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/447_Goldstar_F22_LKU.bin",
+      "sub": "جولدستار"
+    },
+    {
+      "group": "سوفتات LKU",
+      "name": "Goldstar_F8_LKU.bin",
+      "size": 6758400,
+      "date": "2026-10-15",
+      "sha256": "f9bd3324c6b84e2257c926d8b8f41df7d97093960c46bef4e4fa134267a1468c",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/448_Goldstar_F8_LKU.bin",
+      "sub": "جولدستار"
+    },
+    {
+      "group": "MST-999-H2-MINI1 (متوافق مع Daki)",
+      "name": "MST-999-H2-MINI_V3.502_04_2026.bin",
+      "size": 3277056,
+      "date": "2026-10-07",
+      "sha256": "959e874d308c834e5ccce9dde68887ede03dc482ef4caa47cc09dc79b51ceaae",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/84_MST-999-H2-MINI_V3.502_04_2026.bin"
+    },
+    {
+      "group": "QMAX H1 / H2 mini / H3 Mini",
+      "name": "MST-999-H1-MINI_V3.53_14092026.bin",
+      "size": 3277056,
+      "date": "2026-10-10",
+      "sha256": "d9e9da61cb0a32fccb635c1518e99c53fb71a1c7b33eac1e2df06ccb4157e1be",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/192_MST-999-H1-MINI_V3.53_14092026.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "1506T_512_4M_SCB1_14-07-21_20240822.bin",
+      "size": 3743744,
+      "date": "2026-10-10",
+      "sha256": "8e38971cc66a2049e2d482043bd92221d6347efe8860a376a0810b8a7745c1b2",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/188_1506T_512_4M_SCB1_14-07-21_20240822.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "LocalKu_SENATOR_9900_GOLD_2517D_2G_16M_LSN1_Internal_66632_rls6_20260920_032225.bin",
+      "size": 9510912,
+      "date": "2026-10-10",
+      "sha256": "681572fca8483f5955e29f94eebd338002a8a7904b370c8b71a1fea340742d8f",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/204_LocalKu_SENATOR_9900_GOLD_2517D_2G_16M_LSN1_Internal_66632_rls6_20260920_032225.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "Platinum_V242_01092026.bin",
+      "size": 7274752,
+      "date": "2026-10-08",
+      "sha256": "2a1ec3c607a72a030d7aa5880543e914ed9373aee174a092e3d357a7f29446c4",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/129_Platinum_V242_01092026.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "Prime_Z1_V158_01092026.bin",
+      "size": 5861632,
+      "date": "2026-10-08",
+      "sha256": "7b641b43e88185b47936baafadf51fece0aacac949935d82f0e7c5a470b32272",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/130_Prime_Z1_V158_01092026.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "S3030_plus_V136_01092026.bin",
+      "size": 5969152,
+      "date": "2026-10-08",
+      "sha256": "6d9ec7b9aa5cb2d6dc5bfe502a48a6243146778dd2fe906c1985f32dd8ba71bc",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/131_S3030_plus_V136_01092026.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "S4040_V270_01092026.bin",
+      "size": 5722368,
+      "date": "2026-10-08",
+      "sha256": "55f5a7495ed9663b6b89786f260fb4cf4a74bb6aa3e4d7ee2c3da56491b8dd06",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/132_S4040_V270_01092026.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "S5050_V157_01092026.bin",
+      "size": 5582080,
+      "date": "2026-10-08",
+      "sha256": "046391477a010334f389a98ee93f810130bbb5af0557c4107565725a998c82b8",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/128_S5050_V157_01092026.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "S6060_V131_01092026.bin",
+      "size": 5582080,
+      "date": "2026-10-08",
+      "sha256": "2334c839ba7737f725feb9b2e92a29fa89505a193d274a07dc8e87a38af9eb67",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/127_S6060_V131_01092026.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "Senator_A10_V3.02_10092026.bin",
+      "size": 3277056,
+      "date": "2026-10-10",
+      "sha256": "eccdde969f7100018ce999afa5f5b6a33bd382cf60c81620216b580c09029945",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/201_Senator_A10_V3.02_10092026.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "Senator_A20_V3.02_10092026.bin",
+      "size": 3277056,
+      "date": "2026-10-10",
+      "sha256": "c348812a5b8ffd4d4f0c3c63ed72d18ed3fce36878e6d7d972db1d7ef8bc42db",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/198_Senator_A20_V3.02_10092026.bin"
+    },
+    {
+      "group": "سيناتور",
+      "name": "Senator_B200_V3.02_10092026.bin",
+      "size": 3277056,
+      "date": "2026-10-10",
+      "sha256": "c01985e25194d83a2f21bf2d14c75c37709cf794edb4134d13533cc1bca1b8b0",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/199_Senator_B200_V3.02_10092026.bin"
+    },
+    {
+      "group": "TRUMAN",
+      "name": "TRUMAN_TM_1K_1506HV_512M_4M_SVT10_60620_rls6_20250704_135510.bin",
+      "size": 3743744,
+      "date": "2026-10-10",
+      "sha256": "880e866257c583e5d0a06bca698e0a332d8b6a92b0338d55b38b0d37e31d29d7",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/195_TRUMAN_TM_1K_1506HV_512M_4M_SVT10_60620_rls6_20250704_135510.bin"
+    },
+    {
+      "group": "TRUMAN",
+      "name": "TRUMAN_TM_1K_1506tV_512M_4M_SVT10_60620_rls6_20250704_135510.bin",
+      "size": 3743744,
+      "date": "2026-10-10",
+      "sha256": "af897cc6c36d14326368fdb82efc8a816c3fca7a1e4453b92b7e956f4f33754e",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/196_TRUMAN_TM_1K_1506tV_512M_4M_SVT10_60620_rls6_20250704_135510.bin"
+    },
+    {
+      "group": "TRUMAN",
+      "name": "TRUMAN_TM_8K_1506HV_512M_4M_SVT12_60934_rls6_20250711_091252.bin",
+      "size": 3743744,
+      "date": "2026-10-10",
+      "sha256": "563af9c4c87cb18b9cc6d0c0cd9dbc3582736088e5116eda9920a3ff3e3d93b6",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/193_TRUMAN_TM_8K_1506HV_512M_4M_SVT12_60934_rls6_20250711_091252.bin"
+    },
+    {
+      "group": "TRUMAN",
+      "name": "TRUMAN_TM_8K_1506TV_512M_4M_SVT12_60934_rls6_20250711_091252.bin",
+      "size": 3743744,
+      "date": "2026-10-10",
+      "sha256": "70b5412ad0d3614aaafad5c47adf56cbe22bfc2a0dc7555b5315f9b43327bef6",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/194_TRUMAN_TM_8K_1506TV_512M_4M_SVT12_60934_rls6_20250711_091252.bin"
+    },
+    {
+      "group": "تايجر AG",
+      "name": "1506HV_512_4M_SVC1_TIGER_AG_1000_MINI_X2.bin",
+      "size": 3743744,
+      "date": "2026-10-10",
+      "sha256": "e38c0f1b099574eb9fc054d62cf2a064b1425ecd7b63c9540a3f6e749ea99331",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/189_1506HV_512_4M_SVC1_TIGER_AG_1000_MINI_X2.bin"
+    },
+    {
+      "group": "تايجر AG",
+      "name": "1506TV_512_4M_SVC1_TIGER_AG_1000_MINI_X2.bin",
+      "size": 3743744,
+      "date": "2026-10-10",
+      "sha256": "7f91a366606190ade0ebc3429b160fb67224929a9841752eabc57eb05c95a1a0",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/190_1506TV_512_4M_SVC1_TIGER_AG_1000_MINI_X2.bin"
+    },
+    {
+      "group": "تايجر AG",
+      "name": "TIGER T5 -PRO_V2.47.bin",
+      "size": 3277056,
+      "date": "2026-10-10",
+      "sha256": "3461291fd33c653019011cd92a1b0d742888e10587276e53961e7432a3bbf6d8",
+      "url": "https://github.com/AhmedHassanAbdallah/Dish/releases/download/firmware/191_TIGER_T5_-PRO_V2.47.bin"
+    }
+  ],
+  "whats_new": "🔁 المحوّل بقى اسمه CONVERT — حوّل أي صيغة لأي صيغة\n💾 قراءة دمب الفلاش (4 ميجا) وتحويله لملف db15 عادي\n🛰 ضبط الطبق — اختار القمر ومكانك وهيقولك اتجاه الطبق وزاوية ميله\n📡 ملفات قنوات جديدة: سيناتور 9900 Max، رويال 888 Extra\n🧩 كل عناوين الشاشة الرئيسية بتتحدث من السيرفر من غير نسخة جديدة\n🔔 تنبيه أول ما ينزل ملف قنوات جديد\nقم بالتحديث الآن للاستفادة",
+  "donation": {
+    "title": "احمد حسن",
+    "subtitle": "دعمك يساعدنا",
+    "note": "",
+    "number": "01015421255",
+    "pay_number": "01015421255"
+  },
+  "contact": {
+    "name": "احمد حسن",
+    "phone": "01015421255"
+  },
+  "revoked_devices": [
+    {
+      "id": "K3ZABZPW",
+      "at": 1796318977381
+    }
+  ],
+  "revoke_all_at": 0,
+  "exempt_phones": [
+    "01015421255"
+  ],
+  "banned_phones": [
+    "01033460509"
+  ],
+  "files_whats_new": "ملفات جديدة: سيناتور 9900 Max (عربي وإنجليزي، إسلامي ومسيحي)، رويال 888 Extra (عربي إسلامي)"
+}

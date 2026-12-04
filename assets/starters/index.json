@@ -1,0 +1,566 @@
+[
+  {
+    "folder": "90% عربـــى اصـــدار 702",
+    "name": "نايل انجليزى_90%_702.bin",
+    "asset": "starters/mf_021.bin",
+    "family": ""
+  },
+  {
+    "folder": "90% عربـــى اصـــدار 702",
+    "name": "نايل عربى_90%_702.bin",
+    "asset": "starters/mf_022.bin",
+    "family": ""
+  },
+  {
+    "folder": "NET_1TN_LED_128 +H6MINI",
+    "name": "AR_NET-1TN-LED-128.bin",
+    "asset": "starters/mf_024.bin",
+    "family": ""
+  },
+  {
+    "folder": "NET_1TN_LED_128 +H6MINI",
+    "name": "EN_NET-1TN-LED-128.bin",
+    "asset": "starters/mf_025.bin",
+    "family": ""
+  },
+  {
+    "folder": "NET_1TN_LED_256",
+    "name": "AR_NET-1TN-LED-256.bin",
+    "asset": "starters/mf_028.bin",
+    "family": ""
+  },
+  {
+    "folder": "NET_1TN_LED_256",
+    "name": "EN_NET-1TN-LED-256.bin",
+    "asset": "starters/mf_029.bin",
+    "family": ""
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/COMBO_Vanilla_HSP07L",
+    "name": "متحرك انجليزى_COMBO_Vanilla_HSP07L.bin",
+    "asset": "starters/mf_030.bin",
+    "family": ""
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/COMBO_Vanilla_HSP07L",
+    "name": "متحرك عربىCOMBO_Vanilla_HSP07L.bin",
+    "asset": "starters/mf_031.bin",
+    "family": ""
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/COMBO_Vanilla_HSP07L",
+    "name": "نايل انجليزىCOMBO_Vanilla_HSP07L.bin",
+    "asset": "starters/mf_032.bin",
+    "family": ""
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/COMBO_Vanilla_HSP07L",
+    "name": "نايل عربىCOMBO_Vanilla_HSP07L.bin",
+    "asset": "starters/mf_033.bin",
+    "family": ""
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/فانيــــــــــــلا/فانيلا انجليزى",
+    "name": "فانيلا متحرك انجليزى_HSP V1.bin",
+    "asset": "starters/mf_034.bin",
+    "family": "Vanilla HSP V1"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/فانيــــــــــــلا/فانيلا انجليزى",
+    "name": "فانيلا متحرك انجليزى_HSP V2.bin",
+    "asset": "starters/mf_035.bin",
+    "family": "Vanilla HSP V2"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/فانيــــــــــــلا/فانيلا انجليزى",
+    "name": "فانيلا نايل انجليزى_HSP V2.bin",
+    "asset": "starters/mf_036.bin",
+    "family": "Vanilla HSP V2"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/فانيــــــــــــلا/فانيلا انجليزى",
+    "name": "افانيلا نايل انجليزى_HSP_V1.bin",
+    "asset": "starters/mf_037.bin",
+    "family": "Vanilla HSP V1"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/فانيــــــــــــلا/فانيلا عربى",
+    "name": "فانيلا متحرك عربى_HSP V1.bin",
+    "asset": "starters/mf_038.bin",
+    "family": "Vanilla HSP V1"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/فانيــــــــــــلا/فانيلا عربى",
+    "name": "فانيلا متحرك عربى_HSP V2.bin",
+    "asset": "starters/mf_039.bin",
+    "family": "Vanilla HSP V2"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/فانيــــــــــــلا/فانيلا عربى",
+    "name": "فانيلا نايل عربى_HSP V1.bin",
+    "asset": "starters/mf_040.bin",
+    "family": "Vanilla HSP V1"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/فانيــــــــــــلا/فانيلا عربى",
+    "name": "فانيلا نايل عربى_HSP V2.bin",
+    "asset": "starters/mf_041.bin",
+    "family": "Vanilla HSP V2"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/Vanilla_HSP_V3_2517/HSP_V3_2517_EG",
+    "name": "HSP_V3_EG متحرك انجليزى.bin",
+    "asset": "starters/mf_042.bin",
+    "family": "Vanilla HSP V3 (2517 EG)"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/Vanilla_HSP_V3_2517/HSP_V3_2517_EG",
+    "name": "HSP_V3_EG متحرك عربى.bin",
+    "asset": "starters/mf_043.bin",
+    "family": "Vanilla HSP V3 (2517 EG)"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/Vanilla_HSP_V3_2517/HSP_V3_2517_EG",
+    "name": "HSP_V3_EG نايل انجليزى.bin",
+    "asset": "starters/mf_044.bin",
+    "family": "Vanilla HSP V3 (2517 EG)"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/Vanilla_HSP_V3_2517/HSP_V3_2517_EG",
+    "name": "HSP_V3_EG نايل عربى.bin",
+    "asset": "starters/mf_045.bin",
+    "family": "Vanilla HSP V3 (2517 EG)"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/Vanilla_HSP_V3_2517/HSP_V3_2517_JD",
+    "name": "HSP_V3_JD متحرك  انجليزى.bin",
+    "asset": "starters/mf_046.bin",
+    "family": "Vanilla HSP V3 (2517 JD)"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/Vanilla_HSP_V3_2517/HSP_V3_2517_JD",
+    "name": "HSP_V3_JD متحرك عربى.bin",
+    "asset": "starters/mf_047.bin",
+    "family": "Vanilla HSP V3 (2517 JD)"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/Vanilla_HSP_V3_2517/HSP_V3_2517_JD",
+    "name": "HSP_V3_JD نايل انجليزى.bin",
+    "asset": "starters/mf_048.bin",
+    "family": "Vanilla HSP V3 (2517 JD)"
+  },
+  {
+    "folder": "فانيـــــــــــــــلا/Vanilla_HSP_V3_2517/HSP_V3_2517_JD",
+    "name": "HSP_V3_JD نايل عربى.bin",
+    "asset": "starters/mf_049.bin",
+    "family": "Vanilla HSP V3 (2517 JD)"
+  },
+  {
+    "folder": "كــومــبــو 4-8-16/كومبو 4M",
+    "name": "متحرك انجليزى_Combo-4M.bin",
+    "asset": "starters/mf_054.bin",
+    "family": ""
+  },
+  {
+    "folder": "كــومــبــو 4-8-16/كومبو 4M",
+    "name": "متحرك عربى_Combo-4M.bin",
+    "asset": "starters/mf_055.bin",
+    "family": ""
+  },
+  {
+    "folder": "كــومــبــو 4-8-16/كومبو 4M",
+    "name": "نايل انجليزى_COMBO_4MB.bin",
+    "asset": "starters/mf_056.bin",
+    "family": ""
+  },
+  {
+    "folder": "كــومــبــو 4-8-16/كومبو 4M",
+    "name": "نايل عربى_Combo4M.bin",
+    "asset": "starters/mf_057.bin",
+    "family": ""
+  },
+  {
+    "folder": "كــومــبــو 4-8-16/كومبو 8M",
+    "name": "متحرك انجليزى_Combo-8M.bin",
+    "asset": "starters/mf_058.bin",
+    "family": "Combo 8M"
+  },
+  {
+    "folder": "كــومــبــو 4-8-16/كومبو 8M",
+    "name": "متحرك عربى_Combo-8M.bin",
+    "asset": "starters/mf_059.bin",
+    "family": "Combo 8M"
+  },
+  {
+    "folder": "كــومــبــو 4-8-16/كومبو 8M",
+    "name": "نايل انجليزى_Combo-8M.bin",
+    "asset": "starters/mf_060.bin",
+    "family": "Combo 8M"
+  },
+  {
+    "folder": "كــومــبــو 4-8-16/كومبو 8M",
+    "name": "نايل عربى_Combo-8M.bin",
+    "asset": "starters/mf_061.bin",
+    "family": "Combo 8M"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 1",
+    "name": "متحرك انجليزى_Multstream1.bin",
+    "asset": "starters/mf_062.bin",
+    "family": "DK/OTP Multistream V1"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 1",
+    "name": "متحرك عربى_Multstream 1.bin.bin",
+    "asset": "starters/mf_063.bin",
+    "family": "DK/OTP Multistream V1"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 1",
+    "name": "نايل انجليزى_Multstream 1.bin.bin",
+    "asset": "starters/mf_064.bin",
+    "family": "DK/OTP Multistream V1"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 1",
+    "name": "نايل عربى_Multstream 1.bin.bin",
+    "asset": "starters/mf_065.bin",
+    "family": "DK/OTP Multistream V1"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 2",
+    "name": "2517+2517D متحرك انجليزى.bin",
+    "asset": "starters/mf_066.bin",
+    "family": "DK/OTP Multistream V2"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 2",
+    "name": "2517+2517D متحرك عربى.bin",
+    "asset": "starters/mf_067.bin",
+    "family": "DK/OTP Multistream V2"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 2",
+    "name": "2517+2517D نايل انجليزى.bin",
+    "asset": "starters/mf_068.bin",
+    "family": "DK/OTP Multistream V2"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 2",
+    "name": "2517+2517D نايل عربى.bin",
+    "asset": "starters/mf_069.bin",
+    "family": "DK/OTP Multistream V2"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 3",
+    "name": "متحرك انجليزى_Multstream 3.bin.bin",
+    "asset": "starters/mf_070.bin",
+    "family": "DK/OTP Multistream V3"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 3",
+    "name": "متحرك عربى_Multstream 3.bin.bin",
+    "asset": "starters/mf_071.bin",
+    "family": "DK/OTP Multistream V3"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 3",
+    "name": "نايل انجليزى_Multstream 3.bin.bin",
+    "asset": "starters/mf_072.bin",
+    "family": "DK/OTP Multistream V3"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 3",
+    "name": "نايل عربى_Multstream 3.bin.bin",
+    "asset": "starters/mf_073.bin",
+    "family": "DK/OTP Multistream V3"
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 4",
+    "name": "متحرك انجليزى_Multistream 4.bin",
+    "asset": "starters/mf_074.bin",
+    "family": ""
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 4",
+    "name": "متحرك عربى_Multistream 4.bin",
+    "asset": "starters/mf_075.bin",
+    "family": ""
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 4",
+    "name": "نايل انجليزى__Multistream 4.bin",
+    "asset": "starters/mf_076.bin",
+    "family": ""
+  },
+  {
+    "folder": "ملفات مالتى ستريم 1-2-3-4/مالتى ستريم فرجن 4",
+    "name": "نايل عربى__Multistream 4.bin",
+    "asset": "starters/mf_077.bin",
+    "family": ""
+  },
+  {
+    "folder": "اوميجا كلاسيك وباور استار",
+    "name": "نايل انجليزى_BlueMenu V2.bin",
+    "asset": "starters/mf_078.bin",
+    "family": "PUB/EVB Blue Menu V2"
+  },
+  {
+    "folder": "اوميجا كلاسيك وباور استار",
+    "name": "نايل عربى_BlueMenu V2.bin",
+    "asset": "starters/mf_079.bin",
+    "family": "PUB/EVB Blue Menu V2"
+  },
+  {
+    "folder": "رويال 999وستار نت x5 والاشباه",
+    "name": "1NET-1TN--LED1-64 نايل انجليزى.bin",
+    "asset": "starters/mf_084.bin",
+    "family": "PUB/EVB Blue Menu V1 (حسب دليلك)"
+  },
+  {
+    "folder": "رويال 999وستار نت x5 والاشباه",
+    "name": "1NET-1TN--LED1-64 نايل عربى.bin",
+    "asset": "starters/mf_085.bin",
+    "family": "PUB/EVB Blue Menu V1 (حسب دليلك)"
+  },
+  {
+    "folder": "ستار نت سيجــــــــا",
+    "name": "سيجا متحرك انجليزى.bin",
+    "asset": "starters/mf_090.bin",
+    "family": ""
+  },
+  {
+    "folder": "ستار نت سيجــــــــا",
+    "name": "سيجا متحرك عربى.bin",
+    "asset": "starters/mf_091.bin",
+    "family": ""
+  },
+  {
+    "folder": "ستار نت سيجــــــــا",
+    "name": "سيجا نايل انجليزى.bin",
+    "asset": "starters/mf_092.bin",
+    "family": ""
+  },
+  {
+    "folder": "ستار نت سيجــــــــا",
+    "name": "سيجا نايل عربى.bin",
+    "asset": "starters/mf_093.bin",
+    "family": ""
+  },
+  {
+    "folder": "صن بلص معكوس القطبيه",
+    "name": "نايل انجليزى معكوس القطبيه.bin",
+    "asset": "starters/mf_094.bin",
+    "family": ""
+  },
+  {
+    "folder": "صن بلص معكوس القطبيه",
+    "name": "نايل عربى معكوس القطبيه.bin",
+    "asset": "starters/mf_095.bin",
+    "family": ""
+  },
+  {
+    "folder": "صــــن بلــــــص داكــــــــــى",
+    "name": "صن بلص داكى متحرك انجليزى.bin",
+    "asset": "starters/mf_096.bin",
+    "family": "داكي عادي | DK/OTP V1 (حسب دليلك)"
+  },
+  {
+    "folder": "صــــن بلــــــص داكــــــــــى",
+    "name": "صن بلص داكى متحرك عربى.bin",
+    "asset": "starters/mf_097.bin",
+    "family": "داكي عادي | DK/OTP V1 (حسب دليلك)"
+  },
+  {
+    "folder": "صــــن بلــــــص داكــــــــــى",
+    "name": "صن بلص داكى نايل انجليزى.bin",
+    "asset": "starters/mf_098.bin",
+    "family": "داكي عادي | DK/OTP V1 (حسب دليلك)"
+  },
+  {
+    "folder": "صــــن بلــــــص داكــــــــــى",
+    "name": "صن بلص داكى نايل عربى.bin",
+    "asset": "starters/mf_099.bin",
+    "family": "داكي عادي | DK/OTP V1 (حسب دليلك)"
+  },
+  {
+    "folder": "توين | روابط المنشور",
+    "name": "توين 4000 نايل عربي.db",
+    "asset": "starters/twin_0.db",
+    "family": "Twin SQLite"
+  },
+  {
+    "folder": "توين | روابط المنشور",
+    "name": "توين 4000 نايل إنجليزي.db",
+    "asset": "starters/twin_1.db",
+    "family": "Twin SQLite"
+  },
+  {
+    "folder": "توين | روابط المنشور",
+    "name": "توين 4000 متحرك عربي.db",
+    "asset": "starters/twin_2.db",
+    "family": "Twin SQLite"
+  },
+  {
+    "folder": "توين | روابط المنشور",
+    "name": "توين 4000 متحرك إنجليزي.db",
+    "asset": "starters/twin_3.db",
+    "family": "Twin SQLite"
+  },
+  {
+    "folder": "توين | أرشيف الشهر 11",
+    "name": "توين 4000 ثابت EN-20150101033204.db",
+    "asset": "starters/twin_4.db",
+    "family": "Twin SQLite"
+  },
+  {
+    "folder": "توين | أرشيف الشهر 11",
+    "name": "توين 4000 متحرك AR-20150101021846.db",
+    "asset": "starters/twin_5.db",
+    "family": "Twin SQLite"
+  },
+  {
+    "folder": "توين | أرشيف الشهر 11",
+    "name": "توين 4000 ثابت AR-20150101022446.db",
+    "asset": "starters/twin_6.db",
+    "family": "Twin SQLite"
+  },
+  {
+    "folder": "توين | أرشيف الشهر 11",
+    "name": "توين 4000 متحرك EN-20150101012402.db",
+    "asset": "starters/twin_7.db",
+    "family": "Twin SQLite"
+  },
+  {
+    "folder": "داكي | ملفات مسيحية",
+    "name": "نايل مسيحي داكي ثابت.bin",
+    "asset": "starters/christian_nile.bin",
+    "family": "DAKI db15"
+  },
+  {
+    "folder": "داكي | ملفات مسيحية",
+    "name": "متحرك مسيحي داكي.bin",
+    "asset": "starters/christian_moving.bin",
+    "family": "DAKI db15"
+  },
+  {
+    "folder": "ملفات إضافية | إسلامي",
+    "name": "HSP_V1.bin | إسلامي | LM&GO_NEW اسلامي.bin",
+    "asset": "starters/lm_go_new_islamic.bin",
+    "family": "Sunplus db15 | HSP V1 حسب تسمية المستخدم"
+  },
+  {
+    "folder": "ملفات إضافية | مسيحي",
+    "name": "HSP_V1.bin | مسيحي | LM&GO_NEW مسيحي.bin",
+    "asset": "starters/lm_go_new_christian.bin",
+    "family": "Sunplus db15 | HSP V1 حسب تسمية المستخدم"
+  },
+  {
+    "folder": "ملفات إضافية | PUB V2",
+    "name": "PUB_V2.bin | 89300 بايت",
+    "asset": "starters/user_pub_v2.bin",
+    "family": "Sunplus db15 | PUB V2 حسب تسمية المستخدم"
+  },
+  {
+    "folder": "ملفات إضافية | PUB V2",
+    "name": "PUB_V2.bin | 92204 بايت",
+    "asset": "starters/user_pub_v2_92204.bin",
+    "family": "Sunplus db15 | PUB V2 حسب تسمية المستخدم"
+  },
+  {
+    "folder": "ملفات إضافية | DK V2",
+    "name": "DK_V2.bin | 102956 بايت",
+    "asset": "starters/user_dk_v2_102956.bin",
+    "family": "Sunplus db15 | DK V2 حسب تسمية المستخدم"
+  },
+  {
+    "folder": "ملفات إضافية | DK V2",
+    "name": "DK_V2.bin | 106256 بايت",
+    "asset": "starters/user_dk_v2_106256.bin",
+    "family": "Sunplus db15 | DK V2 حسب تسمية المستخدم"
+  },
+  {
+    "folder": "ملفات إضافية | ستارنت X5",
+    "name": "ستارنت X5 والأشباه | PUB EVB V1 | إسلامي.bin",
+    "asset": "starters/user_x5_pub_evb_v1_islamic.bin",
+    "family": "Sunplus db15 | PUB EVB V1 حسب تسمية المستخدم"
+  },
+  {
+    "folder": "ملفات إضافية | ستارنت X5",
+    "name": "ستارنت X5 والأشباه | PUB EVB V1 | مسيحي.bin",
+    "asset": "starters/user_x5_pub_evb_v1_christian.bin",
+    "family": "Sunplus db15 | PUB EVB V1 حسب تسمية المستخدم"
+  },
+  {
+    "folder": "فانيلا HSP V1",
+    "name": "فانيلا HSP V1 إنجليزي إسلامي.bin",
+    "asset": "starters/hsp_v1_en_islamic.bin",
+    "family": "Vanilla HSP V1 | 36/32/88/88"
+  },
+  {
+    "folder": "فانيلا HSP V1",
+    "name": "فانيلا HSP V1 إنجليزي مسيحي.bin",
+    "asset": "starters/hsp_v1_en_christian.bin",
+    "family": "Vanilla HSP V1 | 36/32/88/88"
+  },
+  {
+    "folder": "فانيلا HSP V1",
+    "name": "فانيلا HSP V1 عربي إسلامي.bin",
+    "asset": "starters/hsp_v1_ar_islamic.bin",
+    "family": "Vanilla HSP V1 | 36/32/88/88"
+  },
+  {
+    "folder": "فانيلا HSP V1",
+    "name": "فانيلا HSP V1 عربي مسيحي.bin",
+    "asset": "starters/hsp_v1_ar_christian.bin",
+    "family": "Vanilla HSP V1 | 36/32/88/88"
+  },
+  {
+    "folder": "فانيلا HSP V2",
+    "name": "فانيلا HSP V2 إنجليزي إسلامي.bin",
+    "asset": "starters/hsp_v2_en_islamic.bin",
+    "family": "Vanilla HSP V2 | 36/32/92/92"
+  },
+  {
+    "folder": "فانيلا HSP V2",
+    "name": "فانيلا HSP V2 إنجليزي مسيحي.bin",
+    "asset": "starters/hsp_v2_en_christian.bin",
+    "family": "Vanilla HSP V2 | 36/32/92/92"
+  },
+  {
+    "folder": "فانيلا HSP V2",
+    "name": "فانيلا HSP V2 عربي إسلامي.bin",
+    "asset": "starters/hsp_v2_ar_islamic.bin",
+    "family": "Vanilla HSP V2 | 36/32/92/92"
+  },
+  {
+    "folder": "فانيلا HSP V2",
+    "name": "فانيلا HSP V2 عربي مسيحي.bin",
+    "asset": "starters/hsp_v2_ar_christian.bin",
+    "family": "Vanilla HSP V2 | 36/32/92/92"
+  },
+  {
+    "folder": "داكي",
+    "name": "داكي إنجليزي إسلامي.bin",
+    "asset": "starters/daki_en_islamic.bin",
+    "family": "DAKY db15 | 36/36/92/92"
+  },
+  {
+    "folder": "داكي",
+    "name": "داكي إنجليزي مسيحي.bin",
+    "asset": "starters/daki_en_christian.bin",
+    "family": "DAKY db15 | 36/36/92/92"
+  },
+  {
+    "folder": "داكي",
+    "name": "داكي عربي إسلامي.bin",
+    "asset": "starters/daki_ar_islamic.bin",
+    "family": "DAKY db15 | 36/36/92/92"
+  },
+  {
+    "folder": "داكي",
+    "name": "داكي عربي مسيحي.bin",
+    "asset": "starters/daki_ar_christian.bin",
+    "family": "DAKY db15 | 36/36/92/92"
+  }
+]

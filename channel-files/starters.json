@@ -1,0 +1,32 @@
+[
+  {
+    "name": "سيناتور 9900 Max عربي إسلامي • 1 ديسمبر",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/senator_9900max_ar_islamic_20261201.bin",
+    "file": "senator_9900max_ar_islamic_20261201.bin",
+    "channels": 1042
+  },
+  {
+    "name": "سيناتور 9900 Max عربي مسيحي • 1 ديسمبر",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/senator_9900max_ar_christian_20261201.bin",
+    "file": "senator_9900max_ar_christian_20261201.bin",
+    "channels": 1010
+  },
+  {
+    "name": "سيناتور 9900 Max إنجليزي إسلامي • 1 ديسمبر",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/senator_9900max_en_islamic_20261201.bin",
+    "file": "senator_9900max_en_islamic_20261201.bin",
+    "channels": 1074
+  },
+  {
+    "name": "سيناتور 9900 Max إنجليزي مسيحي • 1 ديسمبر",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/senator_9900max_en_christian_20261201.bin",
+    "file": "senator_9900max_en_christian_20261201.bin",
+    "channels": 997
+  },
+  {
+    "name": "رويال 888 Extra عربي إسلامي • 15 مايو",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/royal_888_extra_ar_islamic_20260515.bin",
+    "file": "royal_888_extra_ar_islamic_20260515.bin",
+    "channels": 1006
+  }
+]
