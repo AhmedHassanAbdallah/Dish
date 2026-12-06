@@ -70,6 +70,11 @@ public class Uni {
                 x.scr = Db.chScr(c);
                 x.hd = Db.chHd(c);
                 x.sat = db.satIndexOf(c);
+                // stream ids live in the record; the top 3 bits of each u16 are flags, the low 13 are the PID
+                x.vid = Db.u16(c, 12) & 0x1FFF;
+                x.aid = Db.u16(c, 20) & 0x1FFF;
+                x.pcr = Db.u16(c, 36) & 0x1FFF;
+                x.pmt = Db.u16(c, 38) & 0x1FFF;
                 byte[] t = db.tpOf(c);
                 if (t != null) {
                     x.freq = Db.u16(t, 16);
@@ -155,7 +160,7 @@ public class Uni {
         for (Sat s : sats) {
             byte[] b = new byte[36];
             if (s.angle10 < 0) b[0] = 0x10;
-            byte[] nb = Db.encode(s.name, 20);
+            byte[] nb = encodeFit(s.name, 20);
             System.arraycopy(nb, 0, b, 4, Math.min(nb.length, 20));
             int a = s.angle10 < 0 ? 3600 + s.angle10 : s.angle10;
             Db.w32(b, 24, a);
@@ -175,10 +180,15 @@ public class Uni {
             for (Ch x : r == 0 ? tv : rad) {
                 byte[] c = new byte[92];
                 c[1] = (byte) (r == 0 ? 1 : 2);
-                byte[] nb = Db.encode(x.name, 42);
+                byte[] nb = encodeFit(x.name, 42);
                 System.arraycopy(nb, 0, c, 2, Math.min(nb.length, 42));
                 Db.w16(c, 44, chTp.get(ci)[0]);
                 Db.w16(c, 46, x.sid);
+                // carry the stream ids so the receiver does not have to scan to learn them
+                if (x.vid > 0 && x.vid < 0x1FFF) Db.w16(c, 12, x.vid & 0x1FFF);
+                if (x.aid > 0 && x.aid < 0x1FFF) Db.w16(c, 20, x.aid & 0x1FFF);
+                if (x.pcr > 0 && x.pcr < 0x1FFF) Db.w16(c, 36, x.pcr & 0x1FFF);
+                if (x.pmt > 0 && x.pmt < 0x1FFF) Db.w16(c, 38, x.pmt & 0x1FFF);
                 c[52] = (byte) x.fav;
                 if (x.scr) c[53] |= 0x10;
                 if (x.hd) Db.w16(c, 54, Db.u16(c, 54) | 1);
@@ -186,7 +196,10 @@ public class Uni {
                 ci++;
             }
         }
-        notes.add("Sunplus: تفاصيل الـ PIDs غير موجودة في هذا الصيغة - الريسيفر يتعلمها عند البحث");
+        boolean anyPid = false;
+        for (Ch x : chs) if (x.vid > 0 || x.aid > 0 || x.pmt > 0) { anyPid = true; break; }
+        if (anyPid) notes.add("Sunplus: تم نقل PIDs الفيديو والصوت وPCR وPMT - الريسيفر غالباً مش هيحتاج بحث، بس بعض الأجهزة بتتحقق منها أول مرة");
+        else notes.add("Sunplus: مفيش PIDs في المصدر - الريسيفر هيتعلمها عند البحث");
         return out.toByteArray();
     }
 
@@ -231,6 +244,7 @@ public class Uni {
                 o.set("SID", (long) x.sid);
                 o.set("Name", x.name);
                 o.set("VideoPID", (long) x.vid);
+                if (x.aid > 0) o.set("AudioPID", (long) x.aid);
                 o.set("PcrPID", (long) x.pcr);
                 o.set("PmtPID", (long) x.pmt);
                 o.set("TTXPID", 8191L);
@@ -244,6 +258,14 @@ public class Uni {
         }
         cx.dirty = true;
         return cx.write();
+    }
+
+    /** Encode for db15; if too long, retry with tatweel (kashida) stripped so endings survive. */
+    static byte[] encodeFit(String s, int max) {
+        byte[] full = Db.encode(s, Integer.MAX_VALUE / 4);
+        if (full.length <= max - 1) return Db.encode(s, max);
+        if (s.indexOf('\u0640') >= 0) return Db.encode(s.replace("\u0640", ""), max);
+        return Db.encode(s, max);
     }
 
     static String esc(String s) {

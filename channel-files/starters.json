@@ -28,5 +28,41 @@
     "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/royal_888_extra_ar_islamic_20260515.bin",
     "file": "royal_888_extra_ar_islamic_20260515.bin",
     "channels": 1006
+  },
+  {
+    "name": "توين 4000 ثابت عربي • 5 ديسمبر",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/twin4000_fixed_ar_20261205.db",
+    "file": "twin4000_fixed_ar_20261205.db",
+    "channels": 1328
+  },
+  {
+    "name": "توين 4000 ثابت إنجليزي • 5 ديسمبر",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/twin4000_fixed_en_20261205.db",
+    "file": "twin4000_fixed_en_20261205.db",
+    "channels": 1352
+  },
+  {
+    "name": "توين 4000 متحرك عربي • 5 ديسمبر",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/twin4000_motor_ar_20261205.db",
+    "file": "twin4000_motor_ar_20261205.db",
+    "channels": 8243
+  },
+  {
+    "name": "توين 4000 متحرك إنجليزي • 5 ديسمبر",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/twin4000_motor_en_20261205.db",
+    "file": "twin4000_motor_en_20261205.db",
+    "channels": 7403
+  },
+  {
+    "name": "توين 4000 متحرك عربي CHMax • 5 ديسمبر",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/twin4000_motor_ar_chmax_20261205.chl",
+    "file": "twin4000_motor_ar_chmax_20261205.chl",
+    "channels": 8243
+  },
+  {
+    "name": "توين 4000 متحرك إنجليزي CHMax • 5 ديسمبر",
+    "url": "https://raw.githubusercontent.com/AhmedHassanAbdallah/Dish/main/channel-files/starters/twin4000_motor_en_chmax_20261205.chl",
+    "file": "twin4000_motor_en_chmax_20261205.chl",
+    "channels": 7403
   }
 ]

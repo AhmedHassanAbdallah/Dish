@@ -17,6 +17,8 @@ public class Starters {
     static final String URL = FileUpdate.BASE + "starters.json";
     static volatile JSONArray list = new JSONArray();
     static volatile boolean loaded, refreshing;
+    /** Why the last download failed (Arabic, shown to the user), or empty. */
+    public static volatile String lastError = "";
 
     static File cacheFile(Context c) { return new File(FileUpdate.dir(c), "starters-cache.json"); }
 
@@ -86,18 +88,25 @@ public class Starters {
             }
         } catch (Exception ignored) { }
         final byte[][] out = new byte[1][];
+        lastError = "";
         Runnable job = () -> {
             try {
                 String url = e.optString("url", "");
-                if (!trusted(url)) return;
+                if (!trusted(url)) { lastError = "رابط غير موثوق"; return; }
                 byte[] d = FileUpdate.fetch(url, 64 * 1024 * 1024);
                 String want = e.optString("sha256", "");
-                if (!want.isEmpty() && !want.equalsIgnoreCase(FileUpdate.sha256(d))) return;
+                if (!want.isEmpty() && !want.equalsIgnoreCase(FileUpdate.sha256(d))) { lastError = "الملف اتنزل ناقص أو متغيّر"; return; }
                 File tmp = new File(f.getPath() + ".tmp");
                 try (FileOutputStream o = new FileOutputStream(tmp)) { o.write(d); }
                 if (!tmp.renameTo(f)) { FileUpdate.copy(tmp, f); tmp.delete(); }
                 out[0] = d;
-            } catch (Throwable ignored) { }
+            } catch (java.net.UnknownHostException | java.net.SocketTimeoutException net) {
+                lastError = "مفيش اتصال بالإنترنت";
+            } catch (java.io.FileNotFoundException nf) {
+                lastError = "الملف مش موجود على السيرفر";
+            } catch (Throwable t) {
+                lastError = t.getMessage() == null ? t.getClass().getSimpleName() : t.getMessage();
+            }
         };
         if (Looper.myLooper() == Looper.getMainLooper()) {
             // Network is not allowed on the UI thread: run it on a helper thread and wait (files are small).
@@ -105,6 +114,7 @@ public class Starters {
             t.start();
             try { t.join(60000); } catch (InterruptedException ignored) { }
         } else job.run();
+        if (out[0] == null && lastError.isEmpty()) lastError = "انتهى وقت التنزيل";
         return out[0];
     }
 }

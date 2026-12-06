@@ -16,7 +16,46 @@ public class Tools {
     public static String kashida(String s, int target, int max) {
         String b = strip(s);
         if (target > max) target = max;
-        int need = target - b.length();
+        return pad(b, target - b.length(), max);
+    }
+
+    /** Approximate on-screen width units of one character on the receivers' OSD Arabic font. */
+    public static final int W_TAT = 6;
+
+    static int glyphW(char c) {
+        if (c == '\u0640') return W_TAT;
+        if (c == ' ') return 4;
+        switch (c) {
+            case 'ا': case 'أ': case 'إ': case 'آ': case 'د': case 'ذ':
+            case 'ر': case 'ز': case 'و': case 'ؤ': case 'ء': case 'ة':
+            case 'ى':
+                return 5;   // alef, dal, reh, waw and friends: narrow
+            case 'م': case 'ع': case 'غ': case 'ح': case 'خ': case 'ج':
+            case 'ه':
+                return 8;   // meem, ain, ghain, hah, khah, jeem, heh: wide
+            default:
+                return 7;
+        }
+    }
+
+    /** Approximate rendered width of a name, tatweel included. */
+    public static int widthOf(String s) {
+        int w = 0;
+        for (int i = 0; i < s.length(); i++) w += glyphW(s.charAt(i));
+        return w;
+    }
+
+    /** Like kashida, but pads until the approximate on-screen width reaches targetW. */
+    public static String kashidaWidth(String s, int targetW, int max) {
+        String b = strip(s);
+        int need = (int) Math.round((targetW - widthOf(b)) / (double) W_TAT);
+        if (need <= 0) return b;
+        return pad(b, need, max);
+    }
+
+    /** Insert 'need' tatweels spread over the connecting slots of b. */
+    static String pad(String b, int need, int max) {
+        if (b.length() + need > max) need = max - b.length();
         if (need <= 0) return b;
         List<Integer> slots = new ArrayList<>();
         for (int i = 0; i + 1 < b.length(); i++)

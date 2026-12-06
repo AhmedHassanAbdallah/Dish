@@ -23,8 +23,9 @@ public class Chmax {
 
     public static boolean looksLike(byte[] d) {
         if (d == null || d.length < 24 || d[0] != '{') return false;
+        // the index object may list its keys in any order, so look for the fields instead of the exact prefix
         String h = new String(d, 0, Math.min(d.length, 256), Charset.forName("UTF-8"));
-        return h.startsWith("{\"Type\":\"index\"") && h.contains("\"ChTV\"") && h.contains("\"CHRadio\"");
+        return h.startsWith("{") && h.contains("\"Type\":\"index\"") && h.contains("\"ChTV\"") && h.contains("\"CHRadio\"");
     }
 
     public static Chmax parse(byte[] data) throws Exception {

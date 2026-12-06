@@ -1,8 +1,12 @@
-build/
+/build/
+/out/
 *.jks
 *.keystore
+*.idsig
+local.properties
+.DS_Store
+*.apk
 *.der
 *.pem
-local.properties
 keystore-password.txt
 __pycache__/
