@@ -5039,7 +5039,7 @@ public class MainActivity extends Activity {
     }
 
     // ================= receiver files (download only, from GitHub) =================
-    static final String RCV_BASE = "https://raw.githubusercontent.com/AhmedHassanAbdallah/receiver-channel-files/main/";
+    static final String RCV_BASE = "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/";
 
     org.json.JSONObject loadReceivers() {
         java.io.File cache = new java.io.File(getFilesDir(), "rcv-index.json");

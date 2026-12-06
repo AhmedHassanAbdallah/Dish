@@ -9,7 +9,7 @@ import java.util.*;
 
 /** Keeps the device in step with the receiver-files repo: new files, replaced files, removed files. Index only; files download on demand. */
 public class RcvSync {
-    static final String URL = "https://raw.githubusercontent.com/AhmedHassanAbdallah/receiver-channel-files/main/receivers.json";
+    static final String URL = "https://raw.githubusercontent.com/Abdelrahman1144/receiver-channel-files/main/receivers.json";
 
     public static class Diff {
         public boolean ok, seeded;
